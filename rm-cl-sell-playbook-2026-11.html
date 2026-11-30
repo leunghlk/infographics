@@ -92,7 +92,7 @@
     <div>
       <h1>Callable Linear 銷售全攻略 <span class="thin">· 一頁講完點 sell：買入價 → 攞返幾多 → issuer 賺咩 → call decision → 打保險 → 被 call 後點 sell</span></h1>
     </div>
-    <div class="asof">報價 <b>2026-11-25</b>｜收回判決已計reissuance cost 0.40｜內部使用 · 勿外傳</div>
+    <div class="asof">報價 <b>2026-11-25</b>｜收回判決已計 NIP（reissue concession desk 實數，按剩餘年期 3/5/7/10bp）｜內部使用 · 勿外傳</div>
   </div>
 
   <!-- ① 點 sell 一句 + 客買入價 -->
@@ -114,7 +114,7 @@
         <div class="kchip"><b>US$1M 面值 → 付 US$1,000,000</b>買得平過面值</div>
         <div class="kchip"><b>票價直線增長率 4.95（非複利）</b>每年每 100 面值 +4.95；息冇被扣減，IRR 已淨</div>
       </div>
-      <div class="cs">對比 CD／債券：<b>價上加成</b>（客付 ≥100、息被壓低）；CL：<b>客付面值價 100</b>（增長率全數）——銀行收入來自價差，而非息差；<span class="g">客收 4.53% 已是淨數（面值價買入）</span>。Barclays TS 白紙黑字："Issue Price includes a commission element"。</div>
+      <div class="cs">對比 CD／債券：<b>價上加成</b>（客付 ≥100、息被壓低）；CL：<b>客付面值價 100</b>（增長率全數）——銀行收入來自價差，而非息差；<span class="g">客收 4.52% 已是淨數（面值價買入）</span>。Barclays TS 白紙黑字："Issue Price includes a commission element"。</div>
     </div>
   </div>
 
@@ -124,9 +124,9 @@
     <tr><th style="width:16%">時點</th><th>贖回價值（每 100 面值）</th><th>US$1,000,000 面值客收</th><th>總回報</th><th>年化回報</th><th style="width:30%">讀法</th></tr>
     <tr><td class="l">第 1 年收回</td><td class="b">104.95</td><td>US$1,049,500</td><td>+4.95%</td><td class="b">4.95%</td><td class="l" rowspan="5" style="font-size:9.2px; color:var(--ink2);">增長表逐年列明——<b style="color:var(--ink)">無論到期或提早收回均按表支付</b>，收回早不會收少。第 1 年最高（息全數入表），之後每年 +4.95 直線遞減年化——<b style="color:var(--navy)">收得早、年化更高</b>（直線無複利）。</td></tr>
     <tr><td class="l">第 2 年收回</td><td class="b">109.90</td><td>US$1,099,000</td><td>+9.9%</td><td class="b">4.83%</td></tr>
-    <tr><td class="l">第 3 年收回</td><td class="b">114.85</td><td>US$1,148,500</td><td>+14.9%</td><td class="b">4.71%</td></tr>
+    <tr><td class="l">第 3 年收回</td><td class="b">114.85</td><td>US$1,148,500</td><td>+14.9%</td><td class="b">4.72%</td></tr>
     <tr><td class="l">第 4 年收回</td><td class="b">119.80</td><td>US$1,198,000</td><td>+19.8%</td><td class="b">4.62%</td></tr>
-    <tr class="mat"><td class="l">到期（第 5 年）</td><td class="b">124.75</td><td>US$1,247,500</td><td>+24.75%</td><td class="b">4.53%</td></tr>
+    <tr class="mat"><td class="l">到期（第 5 年）</td><td class="b">124.75</td><td>US$1,247,500</td><td>+24.75%</td><td class="b">4.52%</td></tr>
   </table>
 
   <!-- ③ issuer 賺咩 + ④ call decision -->
@@ -135,16 +135,16 @@
       <div class="ct">issuer 賺什麼？——不是賺錢，是借錢</div>
       <div class="cs">發行商<b>實收 95、到期還 124.75</b>＝有效融資成本 <span class="g">≈5.60%</span>——與其市場融資水平相若。換到的是：<b>零售資金分散＋五年鎖定＋call option 重借彈性</b>。</div>
       <div class="cs"><span class="r">客戶的「划算」是風險補償</span>：發行商信用風險＋call option（息跌即被收回）＋無流動性——三項代價全寫在紅線內，<b>不是免費午餐</b>。</div>
-      <div class="cs">對比銀行角色：銀行收入藏在折讓（fee 5.00 🔒），<b>不由息差攞</b>——客收 IRR 4.53% 已是淨數（面值價買入）。</div>
+      <div class="cs">對比銀行角色：銀行收入藏在折讓（fee 5.00 🔒），<b>不由息差攞</b>——客收 IRR 4.52% 已是淨數（面值價買入）。</div>
     </div>
     <div class="card">
       <div class="ct">call decision 睇咩——一條式（簡單版）</div>
-      <div class="cs"><b>距離 = 借新錢成本 −（張票剩餘年化成本 ＋ reissuance cost 0.40）</b>　｜　負數＝過線→有誘因收回｜尺：極低≥+0.7／低≥+0.3／中低≥+0.1／中≥−0.1／高</div>
+      <div class="cs"><b>距離 = 借新錢成本 −（張票剩餘年化成本 ＋ NIP，desk 實數按剩餘年期 3/5/7/10bp）</b>　｜　負數＝過線→有誘因收回｜尺：極低≥+0.7／低≥+0.3／中低≥+0.1／中≥−0.1／高</div>
       <div class="win">
-        <div class="wcard"><b>call date 1 2027-11</b>剩餘年化 4.42＋0.40<br>fund 4.84<br><span class="v mid">距離 +0.02 → 中</span></div>
-        <div class="wcard"><b>call date 2 2028-11</b>剩餘年化 4.32＋0.40<br>fund 4.95<br><span class="v mid">距離 +0.23 → 中低</span></div>
-        <div class="wcard"><b>call date 3 2029-11</b>剩餘年化 4.22＋0.40<br>fund 5.03<br><span class="v lo">距離 +0.41 → 低</span></div>
-        <div class="wcard"><b>call date 4 2030-11</b>剩餘年化 4.13＋0.40<br>fund 4.75<br><span class="v mid">距離 +0.22 → 中低</span></div>
+        <div class="wcard"><b>call date 1 2027-11</b>剩餘年化 4.42＋NIP 0.10<br>fund 4.84<br><span class="v lo">距離 +0.32 → 低</span></div>
+        <div class="wcard"><b>call date 2 2028-11</b>剩餘年化 4.32＋NIP 0.07<br>fund 4.95<br><span class="v lo">距離 +0.56 → 低</span></div>
+        <div class="wcard"><b>call date 3 2029-11</b>剩餘年化 4.22＋NIP 0.05<br>fund 5.03<br><span class="v lo">距離 +0.76 → 極低</span></div>
+        <div class="wcard"><b>call date 4 2030-11</b>剩餘年化 4.13＋NIP 0.03<br>fund 4.75<br><span class="v lo">距離 +0.59 → 低</span></div>
       </div>
       <div class="cs"><span class="g">四個 call date 距離全部正數＝全部不過線</span>——4.95@95 極可能坐到尾。NC1：首 12 個月不許收回，2027-11 解禁兼首個 call date。十年實證：收回跟誘因行（2020 最平收最多、2022 最貴收最少）。</div>
     </div>
@@ -156,8 +156,8 @@
       <div class="ct">同保險比較——同坐五年的對決</div>
       <table>
         <tr><th style="width:22%">維度</th><th>五年儲蓄保險（保證回本類）</th><th>CL 5年鎖息（4.95@95）</th></tr>
-        <tr><td class="l">回報</td><td>保證年回報 4.10%（USD 年繳）；回本 113–119.7%</td><td class="b">客收 4.53%；回本 124.75%</td></tr>
-        <tr><td class="l">勝差</td><td>—</td><td class="b">每年多賺約 0.43 厘</td></tr>
+        <tr><td class="l">回報</td><td>保證年回報 4.10%（USD 年繳）；回本 113–119.7%</td><td class="b">客收 4.52%；回本 124.75%</td></tr>
+        <tr><td class="l">勝差</td><td>—</td><td class="b">每年多賺約 0.42 厘</td></tr>
         <tr><td class="l">保障</td><td>身故／危疾保障功能</td><td>沒有——純回報工具</td></tr>
         <tr><td class="l">短年競品</td><td>「進息保」3 年回本 4.14%，但 10 年月息鎖死</td><td class="b">2／3 年客收 4.14–4.24% 一筆過＝真短鎖</td></tr>
       </table>
@@ -183,7 +183,7 @@
     </span>
   </div>
 
-  <div class="ft">條款以正式產品文件（Pricing Supplement）為準｜報價 2026-11-25 實定｜距離判決已計 reissuance cost 0.40｜desk min US$1M／張｜🔒 fee 口徑切勿向客戶披露｜© Hang Seng Bank</div>
+  <div class="ft">條款以正式產品文件（Pricing Supplement）為準｜報價 2026-11-25 實定｜距離判決已計 NIP（desk 實數按剩餘年期）｜desk min US$1M／張｜🔒 fee 口徑切勿向客戶披露｜© Hang Seng Bank</div>
 
 </div>
 </body>
