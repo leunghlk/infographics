@@ -38,6 +38,7 @@
   .quote{border-left:1.5mm solid var(--gold);background:var(--bg);border-radius:0 2.5mm 2.5mm 0;padding:2.5mm 4mm;font-size:12px;color:var(--ink);line-height:1.5}
   .quote .qt{font-size:10.5px;font-weight:900;color:var(--gold);display:block;margin-bottom:0.8mm}
   .quote b{color:var(--grnt)}
+  .eg{font-size:11px;color:var(--ink3);font-weight:600}
   .redrow{border:1px solid var(--line);border-left:2mm solid #dc2626;border-radius:2.5mm;background:#fff;padding:2mm 4.5mm;display:flex;align-items:center;gap:5mm;flex:1}
   .redrow .rt{flex:none;width:52mm;font-size:13.5px;font-weight:900;color:#b91c1c}
   .redrow .rd{flex:1;font-size:12.3px;line-height:1.45;color:var(--ink2)}
@@ -60,13 +61,22 @@
 <!-- P1 產品是什麼 -->
 <div class="pg">
   <div class="hd">
-    <h1>明年主推 Callable Linear <span class="thin">· 面值 100 買入 · 票價每年 +5.43 直線上升 · 到期或被收回一律按增長表一筆過</span></h1>
-    <div class="asof"><b>🔒 內部使用 · 勿外傳</b>｜報價 2026-12-08 desk sheet（客收＝accretion 口徑）｜fee／費用口徑切勿向客戶披露</div>
+    <h1>明年主推 Callable Linear</h1>
+    <div class="asof"><b>🔒 內部使用</b></div>
   </div>
+  <div class="eg">以 5 年主力 B 5.43%（客收 4.92、到期 127.15）為例</div>
   <div class="step"><span class="n">1</span><span class="t">產品機制與增長表</span><small>收得早，年化更高</small></div>
   <div class="card" style="flex:1">
     <div class="ct">5 年主力增長表（每年 +5.43、直線、無複利）——任何一年被收回＝照表連本帶息一筆過</div>
-    <img class="chart" src="b_ladder.png" style="max-height:64mm">
+    <img class="chart" src="b_ladder.png" style="max-height:54mm">
+    <div class="krow">
+      <div class="kchip" style="background:#eef2f6;border-color:#cbd5e1"><b>認購</b>面值 100</div>
+      <div class="kchip" style="background:#eef2f6;border-color:#cbd5e1"><b>第 1–12 個月＝NC1</b>發行商不可收回</div>
+      <div class="kchip" style="background:#eaf5ee;border-color:var(--navy)"><b>第 12 個月</b>首個 call date</div>
+      <div class="kchip" style="background:#eaf5ee;border-color:var(--navy)"><b>第 24／36／48 個月</b>其後每年 call date</div>
+      <div class="kchip" style="background:var(--navy);border-color:var(--navy);color:#fff"><b style="color:#fff">第 60 個月</b>到期＝127.15</div>
+    </div>
+    <div class="cs" style="font-size:9.5px;color:var(--ink3)">時間軸以最終 term sheet 為準；call date＝發行商可提早收回、並按增長表一筆過支付的日期。</div>
   </div>
   <div class="duo">
     <div class="card">
@@ -83,7 +93,7 @@
       </div>
     </div>
   </div>
-  <div class="foot">🔒 內部使用 · 勿外傳｜客收 IRR＝accretion 口徑（面值 100 買入、連本帶息一筆過計返的年化）</div>
+  <div class="foot">🔒 內部使用 · 勿外傳｜客收 IRR＝accretion 口徑（面值 100 買入、連本帶息一筆過計出的年化）</div>
   <div class="pgno">1</div>
 </div>
 
@@ -91,12 +101,12 @@
 <div class="pg">
   <div class="hd">
     <h1>四個銷售角度——由鎖息到贏保險 <span class="thin">· 客戶為何心動</span></h1>
-    <div class="asof"><b>🔒 內部使用 · 勿外傳</b>｜報價 2026-12-08 desk sheet</div>
+    <div class="asof"><b>🔒 內部使用</b></div>
   </div>
   <div class="step"><span class="n">2</span><span class="t">四個角度，各對一類客戶</span></div>
   <div style="display:flex;gap:5mm;flex:1">
     <div style="flex:1;display:flex;flex-direction:column;gap:3mm">
-      <div class="card"><div class="ct">① 鎖息，年期任選</div><div class="cs">5 年客收約 <b>4.92</b>、3 年 <b>4.59</b>、2 年 <b>4.32 厘／年</b>——今日鎖死；5 年到期 127.15（+27.2%）。定存每年到期重新議價，減息越續越低。<span class="g">年期按資金需要選擇，不一定鎖 5 年。</span></div></div>
+      <div class="card"><div class="ct">① 鎖息，年期任選</div><div class="cs">5 年客收約 <b>4.92</b>、3 年 <b>4.59</b>、2 年 <b>4.32 厘／年</b>——今日鎖死；5 年到期 127.15（+27.15%）。CD 年期較短，到期需重新議價，如減息則越續越低。<span class="g">年期按資金需要選擇，不一定鎖 5 年。</span></div></div>
       <div class="card"><div class="ct">② 早收不蝕、年化更高</div><div class="cs">直線增長無複利：首年收回 105.43＝+5.43%；坐到尾 4.92 厘／年。<span class="am">唯一代價＝再投資時息率未必如此高——須主動向客戶說明。</span></div></div>
       <div class="card"><div class="ct">④ 不用看市</div><div class="cs">息是寫死的：市況怎跌都不影響增長表，無需逐日解釋帳面。風險集中一樣＝發行商信用——所以只選 A 級大行。</div></div>
     </div>
@@ -104,7 +114,7 @@
       <div class="card" style="flex:1">
         <div class="ct">③ 贏同坐五年的保險</div>
         <img class="chart" src="b_vs.png" style="max-height:52mm">
-        <div class="cs">同樣坐五年：「精選五年」保證年回報 4.10 vs CL <b>4.92</b>。<br><b>一句對決：</b>要全保證＋保障功能 → 五年儲蓄保險｜要最高鎖定回報 → CL。</div>
+        <div class="cs">同樣坐五年：五年回本保險保證年回報 <b>4.10</b> vs CL <b>4.92</b>。<br><b>一句對決：</b>要全保證＋保障功能 → 五年回本保險｜要最高鎖定回報 → CL。</div>
       </div>
     </div>
   </div>
@@ -115,22 +125,37 @@
 <!-- P4 分流 -->
 <div class="pg">
   <div class="hd">
-    <h1>開口一問，三條路——貨源與分流 <span class="thin">· 報價 2026-12-08 desk sheet</span></h1>
-    <div class="asof"><b>🔒 內部使用 · 勿外傳</b>｜fee／費用口徑切勿向客戶披露</div>
+    <h1>開口一問，三條路——分流＋開場話術</h1>
+    <div class="asof"><b>🔒 內部使用</b></div>
   </div>
   <div class="step"><span class="n">3</span><span class="t">開口第一問照讀：「這筆錢五年內會不會用？」</span><small>不會用 → 5 年版（①／③ 任選）｜會用 → 2／3 年版（②）——年期不一定鎖 5 年</small></div>
-  <div class="duo" style="flex:1;gap:4mm;grid-template-columns:1fr 1fr 1fr">
+  <div class="duo" style="gap:4mm;grid-template-columns:1fr 1fr 1fr">
     <div class="card" style="border-top:2mm solid var(--navy)">
       <div class="ct">① 不會用 → 5 年真鎖息</div>
-      <div class="cs" style="font-size:12px">主力 Barclays 5.43%：<b>客收約 4.92 厘／年</b>、到期 127.15＝+27.2%<br><br>穩信 UBS 4.61%：客收約 4.24 厘／年，<b>Aa2 全場最強發行商</b><br><br><span class="g">desk 判決：全期「極低」＝真鎖息</span></div>
+      <div class="cs" style="font-size:11.5px">主力 Barclays 5.43%：<b>客收約 4.92 厘／年</b>、到期 127.15＝+27.15%<br>穩信 UBS 4.61%：客收約 4.24 厘／年，<b>Aa2 全場最強發行商</b><br><span class="g">desk 判決：全期「極低」＝真鎖息</span></div>
     </div>
     <div class="card" style="border-top:2mm solid var(--gold)">
       <div class="ct">② 會用 → 2／3 年版（年期任選）</div>
-      <div class="cs" style="font-size:12px">3 年 Barclays 4.80%：<b>客收約 4.59 厘／年</b><br><br>2 年 Barclays 4.41%：客收約 4.32 厘／年<br><br><span class="g">每一張「坐到尾」機會都最大——中途真被收回＝照表一筆過、一樣不蝕</span></div>
+      <div class="cs" style="font-size:11.5px">3 年 Barclays 4.80%：<b>客收約 4.59 厘／年</b><br>2 年 Barclays 4.41%：客收約 4.32 厘／年<br><span class="g">每一張「坐到尾」機會都最大——中途真被收回＝照表一筆過、一樣不蝕</span></div>
     </div>
     <div class="card" style="border-top:2mm solid #3d9a63">
       <div class="ct">③ 同坐 5 年、博最高息</div>
-      <div class="cs" style="font-size:12px">Barclays 6.02%：<b>客收約 5.40 厘／年（坐到尾）＝全場最高</b><br><br>desk 判決：大致「低」、尾窗「中」；Bloomberg 收回距離全正數<br><br><span class="g">每一張「坐到尾」機會都最大——中途真被收回＝照表一筆過、一樣不蝕</span></div>
+      <div class="cs" style="font-size:11.5px">Barclays 6.02%：<b>客收約 5.40 厘／年（坐到尾）＝全場最高</b><br>desk 判決：大致「低」、尾窗「中」；Bloomberg 收回距離全正數<br><span class="g">每一張「坐到尾」機會都最大——中途真被收回＝照表一筆過、一樣不蝕</span></div>
+    </div>
+  </div>
+  <div class="duo" style="flex:1">
+    <div style="display:flex;flex-direction:column;gap:2.5mm">
+      <div class="quote"><span class="qt">開場話術——對定存／現金客</span>「這張不是存款——但是一張鎖死息率的銀行票據：年期 2／3／5 年任揀；以 5 年為例，客收約 4 厘 9、白紙黑字一張增長表、到期 127.15 一筆過——你筆錢坐得幾多年，我幫你揀張啱年期，將今日個息鎖死。」</div>
+      <div class="quote"><span class="qt">開場話術——對睇緊五年回本保險的客</span>「同『五年回本保險』一樣坐五年——佢保證 4 厘 1，這張 4 厘 9，每年多 0.8 厘；要保障揀保險，要回報揀這張。」</div>
+    </div>
+    <div class="card">
+      <div class="ct">客三問速答</div>
+      <div class="cs" style="font-size:11.5px">
+        · <b>Q1　會不會蝕本？</b>——不會；客追問「早收後再投資」→ 下一頁用數答。<br><br>
+        · <b>Q2　提早收回是什麼意思？</b>——發行商借新錢的成本低於這張票的息，就會收回（照表支付不受影響）。<br><br>
+        · <b>Q3　中途要用錢點算？</b>——無提早贖回權，靠市價回購：不保證成交、價格未必理想。<span class="am">資金必須真可鎖足年期；不肯定就賣短年版。</span><br><br>
+        <b>分流口訣：</b>唔接受本金風險的客戶 → 受存款保障的定存／短期政府債券（同樣有發行商風險，須說明）｜資金年期不肯定 → 賣 2／3 年短年版｜條款以最終 term sheet 為準
+      </div>
     </div>
   </div>
   <div class="strip">客戶一律以<b>面值 100 買入</b>｜desk 最低認購額 <b>US$1M／張</b>（可按客戶要求，最低認購額降至 <b>US$100K／張</b>）｜人民幣資金 → MXI 轉美元再認購（須披露匯率風險）｜本批每一張「坐到尾」機會均為最大。</div>
@@ -138,54 +163,27 @@
   <div class="pgno">3</div>
 </div>
 
-<!-- P5 話術＋客三問 -->
-<div class="pg">
-  <div class="hd">
-    <h1>對客如何開口——三段照讀＋客三問速答 <span class="thin">· 話術為照讀原文（口語）</span></h1>
-    <div class="asof"><b>🔒 內部使用 · 勿外傳</b></div>
-  </div>
-  <div class="step"><span class="n">4</span><span class="t">照讀話術</span></div>
-  <div class="duo" style="flex:1">
-    <div style="display:flex;flex-direction:column;gap:3mm">
-      <div class="quote"><span class="qt">對定存／現金客（開場）</span>「這張不是存款——但是一張鎖死息率的銀行票據：年期 2／3／5 年任揀；以 5 年為例，客收約 4 厘 9、白紙黑字一張增長表、到期 127.15 一筆過——你筆錢坐得幾多年，我幫你揀張啱年期，將今日個息鎖死。」</div>
-      <div class="quote"><span class="qt">對睇緊保險的客</span>「同『精選五年』一樣坐五年——佢保證 4 厘 1，這張 4 厘 9，每年多 0.8 厘；要保障揀保險，要回報揀這張。」</div>
-      <div class="quote"><span class="qt">客問「被收回點算」</span>「照表連本帶息一筆過賠——收得早不止不蝕，年化仲高；唯一代價係再投資時個息未必咁高，我幫你到時揀最靚嗰張。」</div>
-    </div>
-    <div class="card">
-      <div class="ct">客三問速答</div>
-      <div class="cs" style="font-size:12px">
-        · <b>Q1　會不會蝕本？</b>——按增長表支付，不會因收得早而收少；真正風險＝發行商信用，所以選 A 級大行。<br><br>
-        · <b>Q2　提早收回是什麼意思？</b>——發行商借新錢的成本低於這張票的息，就會收回；客戶不會蝕，收得早年化更高。<br><br>
-        · <b>Q3　中途要用錢點算？</b>——無提早贖回權，靠市價回購：不保證成交、價格未必理想。<span class="am">資金必須真可鎖足年期；不肯定就賣短年版。</span><br><br>
-        <b>分流口訣：</b>完全不接受本金風險 → 定存／短債，不強行推銷｜資金年期不肯定 → 賣 2／3 年短年版｜條款以 Pricing Supplement 為準
-      </div>
-    </div>
-  </div>
-  <div class="foot">🔒 內部使用 · 勿外傳｜話術照讀；數字位跟 2026-12-08 desk sheet，落單前以當日實價為準</div>
-  <div class="pgno">4</div>
-</div>
-
 <!-- P7 ⭐被提早收回點算 counter -->
 <div class="pg">
   <div class="hd">
-    <h1>客問「被提早收回點算」——用數答 <span class="thin">· 低於約 4.8 厘才會蝕＝大概要減息 2–4 次</span></h1>
-    <div class="asof"><b>🔒 內部使用 · 勿外傳</b>｜以 5 年主力 B 5.43%（客收 4.92、到期 127.15）為例</div>
+    <h1>客問「被提早收回點算」——用數答 <span class="thin">· 收回後（約一年後）年年再投資低於 4.8 厘才會蝕</span></h1>
+    <div class="asof"><b>🔒 內部使用</b></div>
   </div>
-  <div class="step"><span class="n">5</span><span class="t">「蝕」的定義：被收回不會蝕本金</span><small>收回日按表一筆過收 105.43＝首年年化 5.43%，高於坐到尾的 4.92%</small></div>
+  <div class="step"><span class="n">4</span><span class="t">「蝕」的定義：被收回不會蝕本金</span><small>收回日按表一筆過收 105.43＝首年年化 5.43%，高於坐到尾的 4.92%</small></div>
   <div class="card" style="flex:1">
     <div class="ct">首年被收回（收 105.43）之後，餘下 4 年再投資——年化多少才會「蝕過坐到尾」？</div>
     <img class="chart" src="b_breakeven.png" style="max-height:60mm">
   </div>
   <div class="duo">
     <div class="card">
-      <div class="ct">打和線＝4.8 厘：收回後年年再投資<b>低過它</b>才會蝕——各選擇的距離</div>
+      <div class="ct">打和線＝4.8 厘：收回後年年再投資<b>低過它</b>才會蝕——「收回」發生在約一年後，屆時的環境：</div>
       <table>
-        <tr><th>再投資去處（今日價）</th><th>今日水平 vs 4.8 厘</th><th>要什麼才會跌穿／蝕</th></tr>
-        <tr><td class="l">新一批 CL（4 年期）</td><td>客收約 4.3–5.4 厘＝高於或貼住</td><td>本已高於打和線</td></tr>
-        <tr><td class="l">3–4 年美元投資級票據</td><td>約 5.2–5.4 厘＝高出 0.4–0.6 厘</td><td class="b">須長息再跌約 0.5 厘＝減息 2 次<br>（每次減息＝長息約跌 0.25 厘）</td></tr>
-        <tr><td class="l">1 年美元定存</td><td>約 4 厘＝唯一低於打和線（低約 0.8 厘）</td><td>須再減息 3–4 次（→約 3 厘）才見明顯差距</td></tr>
+        <tr><th>一年後的再投資去處</th><th>今日水平（參考）</th><th>一年後要跌穿 4.8 厘的條件</th></tr>
+        <tr><td class="l">新一批 CL（4 年期）</td><td>客收約 4.3–5.4 厘</td><td>只要 2027 年未開始減息＝貼線或以上</td></tr>
+        <tr><td class="l">3–4 年美元投資級票據</td><td>約 5.2–5.4 厘</td><td class="b">須長息已跌約 0.5 厘＝共識外減息 2 次（SEP：2027 全年零減息）</td></tr>
+        <tr><td class="l">1 年美元定存</td><td>約 4 厘＝唯一低於打和線</td><td>須再減息 3–4 次（→約 3 厘）才見明顯差距</td></tr>
       </table>
-      <div class="cs" style="font-size:11px">今日政策利率 3.75–4.00%，12 月議息大概率加息一次（→4.00–4.25%）。</div>
+      <div class="cs" style="font-size:11px">每次減息＝0.25 厘；今日政策利率 3.75–4.00%，12 月議息大概率加息一次（→4.00–4.25%）。要蝕＝「早收」＋「一年後再投資息已低於 4.8 厘」兩個小概率同時發生。</div>
     </div>
     <div class="card">
       <div class="ct">vs 主流認為的 2027 年息口走勢</div>
@@ -193,8 +191,8 @@
       <div class="quote">「就算真係提早收回，你第一年已經收咗 5 厘 4，高過坐到尾的 4 厘 9；之後要年年再投資低過 4 厘 8 先會蝕——聯儲局自己都話 2027 年一減息都唔減，即係話呢個情況起碼 2028 年先會發生，到時我再幫你揀最靚嗰張。」</div>
     </div>
   </div>
-  <div class="foot">🔒 內部使用 · 勿外傳｜打和線 4.79%（127.15÷105.43 開四次方−1）；再投資價為約數，落單前以 desk 當日實價為準</div>
-  <div class="pgno">5</div>
+  <div class="foot">🔒 內部使用 · 勿外傳｜打和線 4.79%（127.15÷105.43 開四次方−1）；今日價為參考約數，落單前以 desk 當日實價為準</div>
+  <div class="pgno">4</div>
 </div>
 
 </body>
