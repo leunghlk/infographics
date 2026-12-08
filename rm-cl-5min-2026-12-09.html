@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Callable Linear 5 分鐘速覽 · 年尾見客賣什麼（RM 晨會 2026-12-09 · 內部）</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --navy:#0d6c29; --gold:#C29214;
+    --green:#15803d; --red:#dc2626; --amber:#d97706; --blue:#2563eb;
+    --ink:#1e293b; --ink2:#475569; --ink3:#94a3b8; --line:#d8dee9; --bg:#f6f7fa; --surface:#ffffff;
+    --ambt:#92400e; --grnt:#15803d; --redt:#b91c1c;
+  }
+  html,body{background:var(--bg);}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    color:var(--ink); line-height:1.3;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .sheet{
+    width:297mm; min-height:198mm; margin:6mm auto; background:var(--surface);
+    padding:1.6mm 4mm; box-shadow:0 2px 14px rgba(0,0,0,.10);
+    display:flex; flex-direction:column; gap:1.1mm;
+  }
+  @media print{
+    body{background:#fff;}
+    .sheet{margin:0; box-shadow:none; width:auto; min-height:auto;}
+  }
+  @page{size:A4 landscape; margin:0mm 3.5mm;}
+
+  .hd{display:flex; justify-content:space-between; align-items:flex-end; border-bottom:3px solid var(--navy); padding-bottom:0.7mm;}
+  .hd h1{font-size:15.5px; font-weight:900; letter-spacing:.01em; color:var(--navy);}
+  .hd h1 .thin{color:var(--ink2); font-weight:600; font-size:9.6px;}
+  .hd .asof{text-align:right; font-size:8.2px; color:var(--ink3); line-height:1.3;}
+  .hd .asof b{color:var(--red); font-size:8.6px;}
+
+  .bt{display:flex; align-items:center; gap:1.4mm;}
+  .bt .n{flex:none; width:4.6mm; height:4.6mm; border-radius:50%; background:var(--navy); color:#fff; font-size:10px; font-weight:900; display:flex; align-items:center; justify-content:center;}
+  .bt .t{font-size:11.5px; font-weight:900; color:var(--navy); letter-spacing:.02em;}
+  .bt small{font-size:8.4px; color:var(--ink3); font-weight:600;}
+
+  .duo{display:grid; grid-template-columns:1fr 1fr; gap:1.8mm;}
+  .quad{display:grid; grid-template-columns:repeat(4,1fr); gap:1.4mm;}
+  .tri{display:grid; grid-template-columns:repeat(3,1fr); gap:1.5mm;}
+  .card{border:1px solid var(--line); border-radius:2.2mm; background:#fff; padding:1.4mm 1.9mm 1.1mm; display:flex; flex-direction:column; gap:0.7mm;}
+  .card .ct{font-size:10px; font-weight:900; color:var(--navy);}
+  .card .cs{font-size:8.6px; line-height:1.26; color:var(--ink2);}
+  .card .cs b{color:var(--ink);}
+  .card .cs .g{color:var(--grnt); font-weight:800;}
+  .card .cs .r{color:var(--redt); font-weight:800;}
+  .card .cs .am{color:var(--ambt); font-weight:800;}
+  .krow{display:flex; gap:1.1mm;}
+  .kchip{flex:1; background:var(--bg); border:1px solid var(--line); border-radius:1.6mm; padding:0.8mm 1.1mm; font-size:8.3px; color:var(--ink2); text-align:center;}
+  .kchip b{color:var(--navy); display:block; font-size:9px;}
+
+  .strip{background:var(--bg); border:1px solid var(--line); border-radius:1.8mm; padding:0.9mm 1.8mm; font-size:8.5px; color:var(--ink2); line-height:1.26;}
+  .strip b{color:var(--ink);}
+  .strip .r{color:var(--redt); font-weight:800;}
+  .strip .g{color:var(--grnt); font-weight:800;}
+  .quote{border-left:1.2mm solid var(--gold); background:var(--bg); border-radius:0 1.6mm 1.6mm 0; padding:0.9mm 1.5mm; font-size:8.6px; color:var(--ink); line-height:1.28;}
+  .quote .qt{font-size:8px; font-weight:900; color:var(--gold); display:block;}
+  .ladder{display:flex; align-items:stretch; gap:0.8mm;}
+  .rung{flex:1; background:var(--bg); border:1px solid var(--line); border-radius:1.6mm; padding:0.8mm 0.9mm; text-align:center; font-size:8px; color:var(--ink2);}
+  .rung b{display:block; font-size:9.6px; font-weight:900; color:var(--navy); line-height:1.15;}
+  .rung:first-child{background:var(--navy); border-color:var(--navy);}
+  .rung:first-child b, .rung:first-child{color:#fff;}
+  .rung:last-child{background:#eaf5ee; border-color:var(--navy);}
+
+  .must{background:#fdf1f1; border:1.5px solid #e5b1b1; border-radius:2mm; padding:1mm 1.8mm; display:flex; align-items:center; gap:1.6mm;}
+  .must .mt{flex:none; font-size:10px; font-weight:900; color:var(--red); letter-spacing:.03em;}
+  .must .mi{flex:1; display:grid; grid-template-columns:1.1fr 1fr 1.1fr 1.3fr 1fr; gap:1mm;}
+  .must .m{font-size:8.2px; line-height:1.24; color:#7c2d2d;}
+  .must .m b{font-weight:900;}
+
+  .ft{font-size:7px; color:var(--ink3); line-height:1.22;}
+  .ft b{color:var(--ink2);}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="hd">
+    <div>
+      <h1>年尾見客，賣什麼？Callable Linear 5 分鐘速覽 <span class="thin">· 客三聲音 → 產品 → 四角度 → 分流 L1/L2/L3 → 話術 → 紅線 → jump start</span></h1>
+    </div>
+    <div class="asof"><b>報價 2026-12-08 desk sheet</b>（客收＝accretion 口徑）｜🔒 內部使用 · 勿外傳｜fee／費用口徑切勿向客戶披露｜條款以 Pricing Supplement 為準</div>
+  </div>
+
+  <!-- STEP 1 三種聲音 -->
+  <div class="bt"><span class="n">1</span><span class="t">客戶現在想要什麼——三種聲音，一個答案</span><small>「保本」二字對客不准用</small></div>
+  <div class="duo">
+    <div class="card">
+      <div class="cs">· <b>「不想再蝕」</b>——資金由股票／基金搬到現金與定存，「保本」成為開口第一句<br>· <b>「息要夠，還要鎖到」</b>——定存息高位但浮動：每次續做重新開價；市場共識 2027–28 恢復減息，客坐的只是「今日息」<br>· <b>「不想煩」</b>——不想日日睇價、不想再解釋為何某隻基金又跌</div>
+    </div>
+    <div class="card">
+      <div class="ct">答案就是 Callable Linear</div>
+      <div class="cs">一張<b>鎖死息率的銀行票據</b>：今日鎖死（2／3／5 年任揀），市場下跌與減息都不影響那張「增長表」。<br><span class="r">開口第一句先企穩紅線：</span>它不是存款、不保本——我們賣的是<b>「鎖息＋增長表白紙黑字照付」</b>，風險＝發行商信用。客要的「穩陣感」，用增長表的確定性去答，不用「保本」字眼去答。</div>
+    </div>
+  </div>
+
+  <!-- STEP 2 產品是什麼 -->
+  <div class="bt"><span class="n">2</span><span class="t">產品一句話——layman 版</span><small>面值 100 買入 · 票價每年 +5.43 直線上升 · 到期或被收回一律按增長表一筆過</small></div>
+  <div class="duo">
+    <div class="card">
+      <div class="ct">5 年主力增長表（每年 +5.43、直線、無複利）</div>
+      <div class="ladder">
+        <div class="rung">認購<b>100</b>面值價</div>
+        <div class="rung">第 1 年<b>105.43</b>+5.4%</div>
+        <div class="rung">第 2 年<b>110.86</b></div>
+        <div class="rung">第 3 年<b>116.29</b></div>
+        <div class="rung">第 4 年<b>121.72</b></div>
+        <div class="rung">到期<b>127.15</b>+27.2%</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="ct">收得早，年化更高</div>
+      <div class="cs">任何一年被收回＝照表連本帶息一筆過：2 年版客收約 <b>4.32</b>、3 年 <b>4.59</b>、5 年 <b>4.92 厘／年</b>。<br><span class="g">客聽版：</span>「當它是『息高版定期』最易明——2／3／5 年期都有；同樣坐低收息、息高一截，但不受存款保障、中途不能取回。」</div>
+      <div class="krow">
+        <div class="kchip"><b>息率固定</b>加息也不會調高</div>
+        <div class="kchip"><b>無提早贖回權</b>變現＝市價回購</div>
+        <div class="kchip"><b>只揀 A 級大行</b>風險＝發行商信用</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 3 四個銷售角度 -->
+  <div class="bt"><span class="n">3</span><span class="t">四個銷售角度——由鎖息到贏保險</span><small>客戶為何心動</small></div>
+  <div class="quad">
+    <div class="card"><div class="ct">① 鎖息，年期任揀</div><div class="cs">5 年客收約 <b>4.92</b>、3 年 <b>4.59</b>、2 年 <b>4.32 厘／年</b>——今日鎖死；5 年到期 127.15（+27.2%）。定存每年到期重新講價，減息越續越低。<span class="g">年期跟資金需要揀，不一定鎖 5 年。</span></div></div>
+    <div class="card"><div class="ct">② 早收不蝕、年化更高</div><div class="cs">直線增長無複利：首年收回 105.43＝+5.43%；坐到尾 4.92 厘／年。<span class="am">唯一代價＝再投資時息未必這麼高——這句照講，不收起。</span></div></div>
+    <div class="card"><div class="ct">③ 贏同坐五年的保險</div><div class="cs">同樣坐五年：「精選五年」保證年回報 4.10 vs CL <b>4.92</b>，<span class="g">每年多約 0.8 厘</span>。要保障 → 保險；要最高鎖定回報 → CL。</div></div>
+    <div class="card"><div class="ct">④ 不用睇市</div><div class="cs">息是寫死的：市況怎跌都不影響增長表，不用日日解釋帳面。風險集中一樣＝發行商信用——所以只揀 A 級大行。</div></div>
+  </div>
+
+  <!-- STEP 4 分流 -->
+  <div class="bt"><span class="n">4</span><span class="t">開口一問，三條路——貨源與分流（報價 2026-12-08）</span><small>第一問照讀：「這筆錢五年內會不會用？」不會 → 5 年｜會用 → 2／3 年</small></div>
+  <div class="tri">
+    <div class="card">
+      <div class="ct">L1　不會用 → 5 年真鎖息</div>
+      <div class="cs">主力 Barclays 5.43%：<b>客收約 4.92 厘／年</b>、到期 127.15＝+27.2%<br>穩信 UBS 4.61%：客收約 4.24 厘／年，<b>Aa2 全場最強發行商</b><br><span class="g">desk 判決：全期「極低」＝真鎖息</span></div>
+    </div>
+    <div class="card">
+      <div class="ct">L2　會用 → 2／3 年版（年期任揀）</div>
+      <div class="cs">3 年 Barclays 4.80%：<b>客收約 4.59 厘／年</b><br>2 年 Barclays 4.41%：客收約 4.32 厘／年<br>會被提早收回＝<span class="g">照表連本帶息；收回不是壞事——收得早、年化高</span></div>
+    </div>
+    <div class="card">
+      <div class="ct">L3　同坐 5 年、博最高息</div>
+      <div class="cs">Barclays 6.02%：<b>客收約 5.40 厘／年（坐到尾）＝全場最高</b><br>desk 判決：大致「低」、尾窗「中」；Bloomberg 收回距離全正數——<span class="g">每一張「坐到尾」機會都最大，中途真被收回＝照表一筆過、一樣不蝕</span></div>
+    </div>
+  </div>
+  <div class="strip">客戶一律以<b>面值 100 買入</b>｜desk 最低認購額 <b>US$1M／張</b>（以 desk 確認為準）｜人民幣資金 → MXI 轉美元再認購（須披露匯率風險）｜客收 IRR＝accretion 口徑（面值 100 買入、連本帶息一筆過計返的年化）</div>
+
+  <!-- STEP 5 話術 + 客三問 -->
+  <div class="bt"><span class="n">5</span><span class="t">對客如何開口——三段照讀＋客三問速答</span><small>話術為照讀原文（口語）</small></div>
+  <div class="duo">
+    <div class="card">
+      <div class="quote"><span class="qt">對定存／現金客（開場）</span>「這張不是存款——但是一張鎖死息率的銀行票據：年期 2／3／5 年任揀；以 5 年為例，客收約 4 厘 9、白紙黑字一張增長表、到期 127.15 一筆過——你筆錢坐得幾多年，我幫你揀張啱年期，將今日個息鎖死。」</div>
+      <div class="quote"><span class="qt">對睇緊保險的客</span>「同『精選五年』一樣坐五年——佢保證 4 厘 1，這張 4 厘 9，每年多 0 厘 8；要保障揀保險，要回報揀這張。」</div>
+      <div class="quote"><span class="qt">客問「被收回點算」</span>「照表連本帶息一筆過賠——收得早不止不蝕，年化仲高；唯一代價係再投資時個息未必咁高，我幫你到時揀最靚嗰張。」</div>
+    </div>
+    <div class="card">
+      <div class="cs">· <b>Q1　會不會蝕本？</b>——按增長表支付，不會因收得早而收少；真正風險＝發行商信用，所以揀 A 級大行。<br>· <b>Q2　提早收回是什麼意思？</b>——發行商借新錢平過這張票的息，就收回；你蝕不到，收得早年化仲高。<br>· <b>Q3　中途要用錢點算？</b>——無提早贖回權，靠市價回購：不保證成交、價未必好睇。<span class="am">所以這筆錢要真係鎖得足；不肯定就賣短年版。</span><br><b>分流口訣：</b>完全不接受本金風險 → 定存／短債，不硬賣｜資金年期不肯定 → 賣 2／3 年短年版｜條款以 Pricing Supplement 為準</div>
+    </div>
+  </div>
+
+  <!-- STEP 6 紅線 -->
+  <div class="bt"><span class="n">6</span><span class="t">紅線——賣前必講五句，不是行禮如儀</span><small>保護自己</small></div>
+  <div class="must">
+    <div class="mt">必講五句</div>
+    <div class="mi">
+      <div class="m"><b>① 不是存款、不保本</b>——「保本」二字對客不准用；賣點是鎖息＋增長表照付</div>
+      <div class="m"><b>② 息率固定</b>——認購後加息也不會調高，必須先講明</div>
+      <div class="m"><b>③ 客戶無提早贖回權</b>——中途變現＝市價回購，可能低於買入價</div>
+      <div class="m"><b>④ 發行商信用風險</b>——Barclays Bank PLC（A1／A+／A−）｜UBS AG（Aa2／A+／AA），是銀行實體不是控股公司</div>
+      <div class="m"><b>⑤ 息一筆過支付</b>——到期或收回日按增長表一筆過；條款以 Pricing Supplement 為準</div>
+    </div>
+  </div>
+  <!-- STEP 7 年尾 jump start -->
+  <div class="bt"><span class="n">7</span><span class="t">年尾 jump start：單可以留，客戶的 sense 要現在灌</span><small>三步</small></div>
+  <div class="tri">
+    <div class="card"><div class="ct">① 今個星期：list 客</div><div class="cs">定存 12 月–2 月到期的客｜坐現金的收息客｜睇緊「精選五年」的客｜保單滿期／收花紅的新資金客</div></div>
+    <div class="card"><div class="ct">② 聖誕前：灌 sense（約 coffee，不用收單）</div><div class="quote">「而家有批鎖息票據，2／3／5 年任揀，5 年版客收約 4 厘 9——你 1 月有新錢，嚟搵我。」</div><div class="cs">講完 sense，單自然留咗喺你手。</div></div>
+    <div class="card"><div class="ct">③ 1 月：收單</div><div class="cs">有單即刻搵 desk 拎新 quote（<b>報價有時效</b>）；減息共識下早鎖早著數——一切以 desk 當日實價為準；首張單 E2E：全程跟 kit 紅線＋話術。</div></div>
+  </div>
+  <div class="strip"><b>帶走兩樣：</b>完整 kit＝<b>CL_sales_kit_2026-11</b>（12 頁＋FAQ＋Excel 計算機）｜客戶版一頁 infographic：<b>leunghlk.github.io/infographics/rm-cl-simple-2026-11.html</b>（見客直接開俾佢睇）｜<b>點解而家灌 sense：</b>報價有時效——減息共識下，今日 4 厘 9 好大機會是未來一兩年最好的鎖息數。</div>
+
+  <div class="ft"><b>內部使用 · 勿外傳｜</b>報價 2026-12-08 desk sheet；客收＝accretion 口徑（面值 100 買入）；🔒 fee／費用口徑＝內部口徑，任何客戶面前切勿披露，向客只講「客收約 X 厘／年」；條款以正式產品文件（Pricing Supplement）為準；本頁為 RM 內部培訓材料，不構成產品要約或投資建議。</div>
+
+</div>
+</body>
+</html>
