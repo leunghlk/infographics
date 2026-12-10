@@ -23,15 +23,15 @@
   }
   .sheet{
     width:297mm; min-height:209mm; margin:6mm auto; background:var(--surface);
-    padding:3mm 6mm .8mm; box-shadow:0 2px 14px rgba(0,0,0,.10);
-    display:flex; flex-direction:column; gap:1.0mm;
+    padding:3mm 6mm .6mm; box-shadow:0 2px 14px rgba(0,0,0,.10);
+    display:flex; flex-direction:column; gap:0.9mm;
   }
   @media print{
     body{background:#fff;}
     .sheet{margin:0; box-shadow:none; width:auto; min-height:auto;}
-    @page{size:A4 landscape; margin:3mm 4mm;}
+    @page{size:A4 landscape; margin:2.5mm 3.5mm;}
   }
-  @page{size:A4 landscape; margin:3mm 4mm;}
+  @page{size:A4 landscape; margin:2.5mm 3.5mm;}
 
   /* header */
   .hd{display:flex; justify-content:space-between; align-items:flex-end; border-bottom:2.5px solid var(--ink); padding-bottom:1.2mm;}
@@ -69,7 +69,7 @@
   .cmp .na{color:var(--ink3); font-size:8px;}
   .cmp .pos{color:#0a5c0a; font-weight:700;}
   .cmp .neg{color:#8a2a2a; font-weight:700;}
-  .cmp td .pill{display:inline-block; border-radius:1.4mm; padding:.2mm 2mm; font-size:8.6px; font-weight:800;}
+  .cmp td .pill{display:inline-block; border-radius:1.4mm; padding:.1mm 1.6mm; font-size:8.5px; font-weight:800;}
   .cmp td .pill.good{background:#e9f6e9; color:#0a5c0a;}
   .cmp td .pill.mid{background:#fdf3dc; color:#7a5800;}
   .cmp sup{font-size:6px;}
@@ -77,11 +77,25 @@
   .cmp thead th:nth-child(3) .fn{color:var(--f2);}
   .cmp thead th:nth-child(4) .fn{color:var(--f3);}
   .cmp thead th:nth-child(5) .fn{color:var(--f4);}
+  .cmp thead th:nth-child(2){background:color-mix(in srgb,var(--f1) 10%,#fff);}
+  .cmp thead th:nth-child(3){background:color-mix(in srgb,var(--f2) 10%,#fff);}
+  .cmp thead th:nth-child(4){background:color-mix(in srgb,var(--f3) 10%,#fff);}
+  .cmp thead th:nth-child(5){background:color-mix(in srgb,var(--f4) 10%,#fff);}
+  .cmp td .pill.bad{background:#fbe9e9; color:#8a2a2a;}
+  .cmp.tint tbody td:nth-child(2){background:color-mix(in srgb,var(--f1) 5%,#fff);}
+  .cmp.tint tbody td:nth-child(3){background:color-mix(in srgb,var(--f2) 5%,#fff);}
+  .cmp.tint tbody td:nth-child(4){background:color-mix(in srgb,var(--f3) 5%,#fff);}
+  .cmp.tint tbody td:nth-child(5){background:color-mix(in srgb,var(--f4) 5%,#fff);}
+  .cmp.tint tbody td.lab{background:#fff;}
+  .cmp tr.fitrow td:nth-child(2){background:color-mix(in srgb,var(--f1) 7%,#fff);}
+  .cmp tr.fitrow td:nth-child(3){background:color-mix(in srgb,var(--f2) 7%,#fff);}
+  .cmp tr.fitrow td:nth-child(4){background:color-mix(in srgb,var(--f3) 7%,#fff);}
+  .cmp tr.fitrow td:nth-child(5){background:color-mix(in srgb,var(--f4) 7%,#fff);}
 
   /* 曆年 4 值 mini grid */
   .ys{display:grid; grid-template-columns:repeat(4,1fr); gap:1mm;}
-  .ys .yl{font-size:6.2px; color:var(--ink3); text-align:center; line-height:1.1;}
-  .ys .yv{font-size:8.8px; font-weight:700; text-align:center; background:#fff; border:1px solid var(--line); border-radius:1.2mm; padding:.2mm 0; line-height:1.25;}
+  .ys .yl{font-size:6px; color:var(--ink3); text-align:center; line-height:1.1;}
+  .ys .yv{font-size:8.5px; font-weight:700; text-align:center; background:#fff; border:1px solid var(--line); border-radius:1.2mm; padding:.2mm 0; line-height:1.25;}
   .ys .yv.hi-r{background:#fbe9e9; border-color:#e7c3c3; color:#8a2a2a; font-weight:800;}
   .ys .yv.hi-g{background:#e9f6e9; border-color:#bfe4d2; color:#0a5c0a; font-weight:800;}
   .ys .yl.h22{color:#8a2a2a; font-weight:800;}
@@ -99,16 +113,17 @@
 
   /* 策略板 */
   .board{display:grid; grid-template-columns:1fr 1fr 1fr; gap:2.4mm;}
-  .box{border:1px solid var(--line); background:#fafafa; border-radius:2mm; padding:1.1mm 2.6mm 1mm; font-size:8.6px; line-height:1.42; color:var(--ink2);}
-  .box h3{font-size:8.8px; font-weight:800; color:var(--ink); margin-bottom:.6mm;}
-  .box .li{padding:.4mm 0; border-bottom:1px solid var(--line);}
+  .box{border:1px solid var(--line); border-top:1.3mm solid var(--bc); border-radius:2mm; padding:1.1mm 2.6mm 1mm; font-size:8.6px; line-height:1.42; color:var(--ink2);}
+  .box h3{font-size:8.8px; font-weight:800; color:var(--bc); margin-bottom:.6mm;}
+  .box .li{position:relative; padding:.4mm 0 .4mm 3mm; border-bottom:1px solid var(--line);}
+  .box .li::before{content:"▪"; position:absolute; left:.2mm; top:.35mm; color:var(--bc); font-size:8px;}
   .box .li:last-child{border-bottom:none;}
   .box b{color:var(--ink); font-weight:800;}
   .box .g{color:#0a5c0a; font-weight:800;}
   .box .o{color:#7a5800; font-weight:800;}
   .box .r{color:#8a2a2a; font-weight:800;}
 
-  .ft{border-top:1px solid var(--line); padding-top:.5mm; font-size:5.5px; color:var(--ink3); line-height:1.2; columns:3; column-gap:4mm;}
+  .ft{border-top:1px solid var(--line); padding-top:.4mm; font-size:5.3px; color:var(--ink3); line-height:1.17; columns:3; column-gap:4mm;}
 </style>
 </head>
 <body>
@@ -188,16 +203,16 @@
         <td><div class="ys"><span class="yl h22">2022</span><span class="yl">2023</span><span class="yl">2024</span><span class="yl">2025</span><span class="yv hi-r">−8.46</span><span class="yv">+7.47</span><span class="yv">+2.92</span><span class="yv">+9.55</span></div></td></tr>
       <tr><td class="lab">3Y 波動／Sharpe</td>
         <td class="na">~4%¹／—</td>
-        <td><b>0.51%</b> 全場最低／0.68</td>
+        <td><span class="pill good">0.51%</span> 最低／0.68</td>
         <td>1.93%／0.15</td>
         <td>4.62%／0.02</td></tr>
       <tr><td class="lab">52W 回撤<small>（12-09 NAV）</small></td>
         <td class="na">—¹</td>
         <td class="g">−0.9%</td>
         <td>−3.1%</td>
-        <td class="neg">−8.3% 全場最深</td></tr>
+        <td><span class="pill bad">−8.3% 最深</span></td></tr>
       <tr><td class="lab">派息率<small>（FSM 月派年化）</small></td>
-        <td><b class="g">6.00%</b> 目標²</td>
+        <td><span class="pill good">6.00% 目標²</span></td>
         <td>4.09%</td>
         <td>5.06%</td>
         <td>6.32%</td></tr>
@@ -226,7 +241,7 @@
         <td><span class="pill good">+0.5pp</span></td>
         <td><span class="pill mid">−0.2pp 貼線</span></td>
         <td><span class="pill good">+0.9pp⁴</span></td></tr>
-      <tr><td class="lab">適合咩客</td>
+      <tr class="fitrow"><td class="lab">適合咩客</td>
         <td>1–2 級收息客：要 AAA＋6 厘月派</td>
         <td>12 個月內短錢</td>
         <td>1–3 年怕再加息純債客</td>
@@ -236,7 +251,7 @@
 
   <div class="slab">二、議息後部署<span class="hint">欄位對齊上表——持有／換馬／新錢／時機</span><span class="rule"></span></div>
 
-  <table class="cmp">
+  <table class="cmp tint">
     <tbody>
       <tr><td class="lab"><span class="tlab hold">持有</span></td>
         <td class="dt">—（IPO 新基金，市場無既有持貨客）</td>
@@ -264,19 +279,19 @@
   <div class="slab">三、三條快答<span class="hint">新錢買邊隻｜長揸洗唔洗沽｜直債 vs Callable Linear</span><span class="rule"></span></div>
 
   <div class="board">
-    <div class="box">
+    <div class="box" style="--bc:var(--f1)">
       <h3>① 新錢買邊隻（跟錢年期）</h3>
       <div class="li"><b>&lt;12 個月</b> → <span class="g">ultra short／3M CD</span>——3M 到期續做息跟升</div>
       <div class="li"><b>1–3 年</b> → <span class="g">SUPRA</span>（AAA＋6 厘月息）／<span class="g">short duration</span>（7 年實績）</div>
       <div class="li"><b>≥3 年</b> → <span class="g">PIMCO Income II 分注</span>（start YTM 8.65%）</div>
     </div>
-    <div class="box">
+    <div class="box" style="--bc:var(--f2)">
       <h3>② 長揸收息客——洗唔洗沽？</h3>
       <div class="li"><b>四隻都唔使沽</b>——揸夠存續期年數＝鎖定 start yield；Δy 轉負＝債價回升、票息照收</div>
       <div class="li"><b>唯一換出</b>：安聯浮息 U45707（派 6%、賺 ~4%）→ <span class="g">SUPRA／short duration</span></div>
       <div class="li">長債基怕再加息 → <span class="g">拆半減敏</span>，唔使全沽</div>
     </div>
-    <div class="box">
+    <div class="box" style="--bc:var(--f4)">
       <h3>③ 直債 vs Callable Linear</h3>
       <div class="li"><b>直債</b>：扣費後<span class="o">淨收 ~5.4–5.6%/年</span>｜半年息｜中途可沽</div>
       <div class="li"><b>CL</b>：面值 100、零息滾存｜客收 2/3/5 年 <b>4.32／4.59／4.92</b>（進取 ~5.40）｜首年 NC1</div>
@@ -285,7 +300,7 @@
   </div>
 
   <div class="ft">
-    重要資料 — 回報為過往表現，未必代表未來表現。平台回報（YTD／1 年／3／5 年年化及曆年）為恒生基金平台口徑，截至 2026-11-30（2026-12-10 抓取）；波動及 Sharpe 為平台 3 年口徑（至 2026-11-30）；52 週回撤按 2026-12-09 NAV 對 52 週高位計算。存續期／YTM（費用前）／評級為 factsheet 2026-09-30 口徑（PIMCO YTM 為基金整體、基準貨幣）。派息率按恒生 FSM 最新月度分派年化（除息日 2026-11-25）；覆蓋＝YTM −管理費 −派息率，僅供比較參考。派息不保證，各基金條款均可從收益或資本中支付——從資本支付等同退回部分原有投資，可令每股資產淨值即時減少；PIMCO GIS 收益基金 II 章程明載股息將從基金的資本中扣除；正派息率不代表正總回報。¹SUPRA 欄所有數據（YTM 6.11%、存續期 2.48 年、3 年累積約 18% 及其年化換算、波幅約 4%、年初至今正回報、風險級別、費用）均為發行商模擬組合／發售文件資料（2026-12）：基金尚未成立（成立日 2027-01-13），無實際業績紀錄，模擬數據非實際表現亦非保證；港元類別代號 U45912（發行商資料），其餘派息貨幣類別代號以發售文件為準。²目標派息非保證、可從資本支付；對沖貨幣類別涉及對沖成本。³超國家債券發行機構（世界銀行／IFC／亞洲開發銀行等）過往四十年無違約紀錄（發行商資料，僅作說明用途）。⁴覆蓋數字未反映 PIMCO II「股息從資本扣除」條款警示，條款以章程為準。⁵Callable Linear 為銀行發行商信用票據：客戶一律面值 100 買入、年期內不派息，到期或被提早收回按增長表一筆過支付，客收年化為到期值幾何換算（報價 2026-12-08 desk sheet，隨市況重報、以認購日為準）；非存款、不保本，NC1＝首年不可贖回，提早收回涉再投資風險，條款以 Pricing Supplement 為準；入場門檻 min US$1M（可降 US$10 萬）。直債報價（3 年期投資級銀行高級債 ~5.7–5.9%）為市場報價參考，費用按認購費約 1% 攤 3 年示意，實際收費及報價以銀行當日為準；直債與 CL 同為單一發行商信用，無基金式分散。息口數據（FOMC 2026-12-09 決議、點陣圖、10Y 4.937%）出市場簡報（彭博等）；「1 月及 3–4 月再加息」為市場預期，並非承諾；部署節奏為示例，須按客戶風險承受能力調整。匯豐超短期債券以國債期貨調節存續期，基金可使用金融衍生工具，涉對手方、流通性及波動風險；風險級別為恒生平台 1–5 級內部評估。基金非存款、不受存款保障計劃保障。本頁 2026-12-11 更新，僅供客戶參考，非投資建議或要約；認購前請參閱基金章程、KFS 及 SUPRA 發售文件，條款以正式文件為準。
+    重要資料 — 回報為過往表現，未必代表未來表現。平台回報（YTD／1 年／3／5 年年化及曆年）為恒生基金平台口徑，截至 2026-11-30；波動及 Sharpe 為平台 3 年口徑（至 2026-11-30）；52 週回撤按 2026-12-09 NAV 對 52 週高位計算。存續期／YTM（費用前）／評級為 factsheet 2026-09-30 口徑（PIMCO YTM 為基金整體、基準貨幣）。派息率按恒生 FSM 最新月度分派年化（除息日 2026-11-25）；覆蓋＝YTM −管理費 −派息率，僅供比較參考。派息不保證，各基金條款均可從收益或資本中支付——從資本支付等同退回部分原有投資，可令每股資產淨值即時減少；PIMCO GIS 收益基金 II 章程明載股息將從基金的資本中扣除。¹SUPRA 欄所有數據（YTM 6.11%、存續期 2.48 年、3 年累積約 18% 及其年化換算、波幅約 4%、年初至今正回報、風險級別、費用）均為發行商模擬組合／發售文件資料（2026-12）：基金尚未成立（成立日 2027-01-13），無實際業績紀錄，模擬數據非實際表現亦非保證；港元類別代號 U45912（發行商資料），其餘派息貨幣類別代號以發售文件為準。²目標派息非保證、可從資本支付；對沖貨幣類別涉及對沖成本。³超國家債券發行機構（世界銀行／IFC／亞洲開發銀行等）過往四十年無違約紀錄（發行商資料）。⁴覆蓋數字未反映 PIMCO II「股息從資本扣除」條款警示，條款以章程為準。⁵Callable Linear 為銀行發行商信用票據：客戶一律面值 100 買入、年期內不派息，到期或被提早收回按增長表一筆過支付，客收年化為到期值幾何換算（報價 2026-12-08 desk sheet，隨市況重報、以認購日為準）；非存款、不保本，NC1＝首年不可贖回，提早收回涉再投資風險，條款以 Pricing Supplement 為準；入場門檻 min US$1M（可降 US$10 萬）。直債報價（3Y IG 銀行 senior ~5.7–5.9%）為市場參考，認購費 ~1% 攤 3 年示意，實際以銀行當日為準；直債與 CL 同為單一發行商信用。息口數據（FOMC 2026-12-09 決議、點陣圖、10Y 4.937%）出市場簡報（彭博等）；「1 月及 3–4 月再加息」為市場預期，並非承諾；部署節奏為示例，須按客戶風險承受能力調整。匯豐超短期債券以國債期貨調節存續期，基金可使用金融衍生工具，涉對手方、流通性及波動風險；風險級別為恒生平台內部評估。基金非存款、不受存款保障。本頁 2026-12-11 更新，僅供客戶參考，非投資建議或要約；認購前請參閱基金章程、KFS 及 SUPRA 發售文件，條款以正式文件為準。
   </div>
 </div>
 
