@@ -65,13 +65,13 @@
   .cmp td b{font-weight:800;}
   .cmp tbody tr:nth-child(even) td{background:#fafbfc;}
   .cmp tbody tr:nth-child(even) td:nth-child(n+3){background:color-mix(in srgb,#fafbfc 70%,#fff);}
-  .cmp .g{color:#0a5c0a; font-weight:800;}
+  .cmp .g{color:#0b7a3e; font-weight:800;}
   .cmp .na{color:var(--ink3); font-size:8px;}
-  .cmp .pos{color:#0a5c0a; font-weight:700;}
-  .cmp .neg{color:#8a2a2a; font-weight:700;}
+  .cmp .pos{color:#0b7a3e; font-weight:800;}
+  .cmp .neg{color:#c0392b; font-weight:800;}
   .cmp td .pill{display:inline-block; border-radius:1.4mm; padding:.1mm 1.6mm; font-size:8.5px; font-weight:800;}
-  .cmp td .pill.good{background:#e9f6e9; color:#0a5c0a;}
-  .cmp td .pill.mid{background:#fdf3dc; color:#7a5800;}
+  .cmp td .pill.good{background:#0d9d58; color:#fff;}
+  .cmp td .pill.mid{background:#e08e00; color:#fff;}
   .cmp sup{font-size:6px;}
   .cmp thead th:nth-child(2) .fn{color:var(--f1);}
   .cmp thead th:nth-child(3) .fn{color:var(--f2);}
@@ -81,7 +81,7 @@
   .cmp thead th:nth-child(3){background:color-mix(in srgb,var(--f2) 10%,#fff);}
   .cmp thead th:nth-child(4){background:color-mix(in srgb,var(--f3) 10%,#fff);}
   .cmp thead th:nth-child(5){background:color-mix(in srgb,var(--f4) 10%,#fff);}
-  .cmp td .pill.bad{background:#fbe9e9; color:#8a2a2a;}
+  .cmp td .pill.bad{background:#d64545; color:#fff;}
   .cmp.tint tbody td:nth-child(2){background:color-mix(in srgb,var(--f1) 5%,#fff);}
   .cmp.tint tbody td:nth-child(3){background:color-mix(in srgb,var(--f2) 5%,#fff);}
   .cmp.tint tbody td:nth-child(4){background:color-mix(in srgb,var(--f3) 5%,#fff);}
@@ -96,8 +96,8 @@
   .ys{display:grid; grid-template-columns:repeat(4,1fr); gap:1mm;}
   .ys .yl{font-size:6px; color:var(--ink3); text-align:center; line-height:1.1;}
   .ys .yv{font-size:8.5px; font-weight:700; text-align:center; background:#fff; border:1px solid var(--line); border-radius:1.2mm; padding:.2mm 0; line-height:1.25;}
-  .ys .yv.hi-r{background:#fbe9e9; border-color:#e7c3c3; color:#8a2a2a; font-weight:800;}
-  .ys .yv.hi-g{background:#e9f6e9; border-color:#bfe4d2; color:#0a5c0a; font-weight:800;}
+  .ys .yv.hi-r{background:#fadada; border-color:#d98a8a; color:#b03030; font-weight:800;}
+  .ys .yv.hi-g{background:#dcf3e3; border-color:#7fc99a; color:#0b7a3e; font-weight:800;}
   .ys .yl.h22{color:#8a2a2a; font-weight:800;}
 
   /* 部署表 */
@@ -204,12 +204,12 @@
       <tr><td class="lab">3Y 波動／Sharpe</td>
         <td class="na">~4%¹／—</td>
         <td><span class="pill good">0.51%</span> 最低／0.68</td>
-        <td>1.93%／0.15</td>
-        <td>4.62%／0.02</td></tr>
+        <td><span class="pill mid">1.93%</span>／0.15</td>
+        <td><span class="pill bad">4.62%</span>／0.02</td></tr>
       <tr><td class="lab">52W 回撤<small>（12-09 NAV）</small></td>
         <td class="na">—¹</td>
-        <td class="g">−0.9%</td>
-        <td>−3.1%</td>
+        <td><span class="pill good">−0.9%</span></td>
+        <td><span class="pill mid">−3.1%</span></td>
         <td><span class="pill bad">−8.3% 最深</span></td></tr>
       <tr><td class="lab">派息率<small>（FSM 月派年化）</small></td>
         <td><span class="pill good">6.00% 目標²</span></td>
@@ -227,10 +227,10 @@
         <td>A−／BBB+</td>
         <td>A+（HY 僅 1.6%）</td></tr>
       <tr><td class="lab">有效存續期</td>
-        <td>2.48 年¹</td>
-        <td><b>0.40 年</b></td>
-        <td>2.45 年</td>
-        <td class="neg"><b>7.51 年</b> 全場最長</td></tr>
+        <td><span class="pill mid">2.48 年¹</span></td>
+        <td><span class="pill good">0.40 年</span></td>
+        <td><span class="pill mid">2.45 年</span></td>
+        <td><span class="pill bad">7.51 年</span> 全場最長</td></tr>
       <tr><td class="lab">管理費／認購費上限</td>
         <td>1.00%／5%¹</td>
         <td>0.30%／3%</td>
@@ -255,9 +255,9 @@
     <tbody>
       <tr><td class="lab"><span class="tlab hold">持有</span></td>
         <td class="dt">—（IPO 新基金，市場無既有持貨客）</td>
-        <td class="dt"><span class="g">✓ 照收</span>——d 0.40 對再加息近乎免疫</td>
-        <td class="dt"><span class="g">✓ 照收</span>——揸夠 2.45 年＝鎖定 start yield</td>
-        <td class="dt"><span class="g">✓ 照收</span>——start YTM 8.65% 已鎖定</td></tr>
+        <td class="dt"><span class="pill good">✓ 照收</span>——d 0.40 對再加息近乎免疫</td>
+        <td class="dt"><span class="pill good">✓ 照收</span>——揸夠 2.45 年＝鎖定 start yield</td>
+        <td class="dt"><span class="pill good">✓ 照收</span>——start YTM 8.65% 已鎖定</td></tr>
       <tr><td class="lab"><span class="tlab sw">換馬</span></td>
         <td class="dt"><b>U45707 派本工具的首選目的地</b>——派息有 6.11% YTM 支持</td>
         <td class="dt">無須——錢超過 12 個月先轉出</td>
@@ -279,19 +279,19 @@
   <div class="slab">三、三條快答<span class="hint">新錢買邊隻｜長揸洗唔洗沽｜直債 vs Callable Linear</span><span class="rule"></span></div>
 
   <div class="board">
-    <div class="box" style="--bc:var(--f1)">
+    <div class="box" style="--bc:#7048c8">
       <h3>① 新錢買邊隻（跟錢年期）</h3>
-      <div class="li"><b>&lt;12 個月</b> → <span class="g">ultra short／3M CD</span>——3M 到期續做息跟升</div>
+      <div class="li"><b>&lt;12 個月</b> → <span class="g">ultra short／3M CD</span>——SUPRA 認購費 5%＋有價格波動，短錢唔抵；CD 有存保</div>
       <div class="li"><b>1–3 年</b> → <span class="g">SUPRA</span>（AAA＋6 厘月息）／<span class="g">short duration</span>（7 年實績）</div>
       <div class="li"><b>≥3 年</b> → <span class="g">PIMCO Income II 分注</span>（start YTM 8.65%）</div>
     </div>
-    <div class="box" style="--bc:var(--f2)">
+    <div class="box" style="--bc:#3b556e">
       <h3>② 長揸收息客——洗唔洗沽？</h3>
       <div class="li"><b>四隻都唔使沽</b>——揸夠存續期年數＝鎖定 start yield；Δy 轉負＝債價回升、票息照收</div>
       <div class="li"><b>唯一換出</b>：安聯浮息 U45707（派 6%、賺 ~4%）→ <span class="g">SUPRA／short duration</span></div>
       <div class="li">長債基怕再加息 → <span class="g">拆半減敏</span>，唔使全沽</div>
     </div>
-    <div class="box" style="--bc:var(--f4)">
+    <div class="box" style="--bc:#b03a6e">
       <h3>③ 直債 vs Callable Linear</h3>
       <div class="li"><b>直債</b>：扣費後<span class="o">淨收 ~5.4–5.6%/年</span>｜半年息｜中途可沽</div>
       <div class="li"><b>CL</b>：面值 100、零息滾存｜客收 2/3/5 年 <b>4.32／4.59／4.92</b>（進取 ~5.40）｜首年 NC1</div>
