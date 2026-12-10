@@ -63,10 +63,12 @@
   .st.lock{background:#e2e8e0; color:#475569;}
   .lgd{font-size:9px; color:var(--ink2); margin-top:1mm; line-height:1.4;}
   .lgd b{color:var(--ink);}
-  .key{font-size:10.3px; font-weight:800; color:var(--navy); background:#e9f4eb; border-left:3px solid var(--navy); border-radius:1.5mm; padding:1.2mm 2.4mm; margin-top:1mm; line-height:1.4;}
+  .key{font-size:10.3px; font-weight:400; color:var(--navy); background:#e9f4eb; border-left:3px solid var(--navy); border-radius:1.5mm; padding:1.2mm 2.4mm; margin-top:1mm; line-height:1.4;}
+  .key b{font-weight:800;}
   .mini{background:var(--bg); border:1px solid var(--line); border-radius:1.5mm; padding:1.4mm 2.4mm; font-size:9.6px; line-height:1.45; color:var(--ink2);}
   .mini .mt{font-size:10.3px; font-weight:900; color:var(--amber, #b45309); margin-bottom:0.8mm;}
   .mini b{color:var(--ink);}
+  .mini .warn{font-weight:800; color:#9a3412;}
 
   .duo{display:grid; grid-template-columns:1fr 1fr; gap:3.5mm; align-items:stretch;}
   .card{border:1px solid var(--line); border-radius:2mm; background:#fff; padding:1.8mm 2.4mm; display:flex; flex-direction:column; gap:1mm;}
@@ -153,12 +155,12 @@
         <rect x="315" y="128" rx="8" width="64" height="17" fill="#fee2e2"/>
         <text x="347" y="140.5" font-size="10.5" font-weight="900" fill="#dc2626" text-anchor="middle">↓ 0.34 厘</text>
       </svg>
-      <div class="key">票息跟隨市場「遠期利率曲線」，不是議息日——計入 2027 年或再加息約 0.5% 之後，市場認為通脹受控的機會增加、毋須長期維持高息，長端債息回落（美國 10 年期 5.00%→4.94%），遠期曲線下移，票息梯不升反跌。</div>
+      <div class="key">票息跟隨市場「<b>遠期利率曲線</b>」，不是議息日——計入 2027 年或再加息約 0.5% 之後，市場認為<b>通脹受控的機會增加</b>、毋須長期維持高息，長端債息回落（美國 10 年期 5.00%→4.94%），遠期曲線下移，<b>票息梯不升反跌</b>。</div>
       <div class="mini">
         <div class="mt">點解今日認購，之後轉鷹／轉鴿都較上算？</div>
         <div>· <b>轉鷹</b>（真再加息）：閣下已鎖定今日梯階、坐到尾照收今日高息；新票息只會反映「市場估錯的差額」——預期一形成即入價（實數：12/8→12/10，5.43%→5.09%）。</div>
         <div>· <b>轉鴿</b>（減息提前）：新票息梯只會更低（聯儲局自身預測 2028 年底 4.1%、2029 年底 3.6%），而即使屆時被收回，閣下仍按增長表袋足已增長年份、本金早落袋。</div>
-        <div>· 唯一的輸法，是永遠在等一個更好的價：按聯儲局自身預測，2028 年起利率步入回落段（年底中位數 4.1%→3.6%）——到那段時間才認購，票息梯只會低過今日，更好的價不會在回落段出現。</div>
+        <div class="warn">· 唯一的輸法，是永遠在等一個更好的價：按聯儲局自身預測，2028 年起利率步入回落段（年底中位數 4.1%→3.6%）——到那段時間才認購，票息梯只會低過今日，更好的價不會在回落段出現。</div>
       </div>
     </div>
 
@@ -183,7 +185,7 @@
         <rect x="162" y="52" rx="8" width="62" height="17" fill="#e2e8e0"/>
         <text x="193" y="64.5" font-size="10.5" font-weight="900" fill="#475569" text-anchor="middle">約 −2 點</text>
       </svg>
-      <div class="key">三條數講晒：①坐到到期＝100＋5.38×5＝126.90；②第 2 年被收回＝先按增長表收取 110.76（頭兩年已袋 10.76 厘增長），剩餘 3 年以聯儲局 2028 年預測 4.1% 再投資＝110.76×(1.041)³＝124.9；③全程不認購、坐浮動息＝100×(1.041)⁵＝122.3。<br>「少約 2 點」是與「不被收回的平行宇宙」比較——但真正的選擇從來不是「做與不做」：即使最不利情境（被收回＋低息再投資），認購者的 124.9 仍<b>多過不認購的 122.3（多 2.7 點）</b>——任何利率路徑，鎖了息的客戶都佔先。</div>
+      <div class="key">三條數講晒：①坐到到期＝100＋5.38×5＝<b>126.90</b>；②第 2 年被收回＝先按增長表收取 110.76（頭兩年已袋 10.76 厘增長），剩餘 3 年以聯儲局 2028 年預測 4.1% 再投資＝110.76×(1.041)³＝<b>124.9</b>；③全程不認購、坐浮動息＝100×(1.041)⁵＝<b>122.3</b>。<br>「少約 2 點」是與「不被收回的平行宇宙」比較——但真正的選擇從來不是「做與不做」：即使最不利情境（被收回＋低息再投資），認購者的 <b>124.9 仍多過不認購的 122.3（多 2.7 點）</b>——<b>任何利率路徑，鎖了息的客戶都佔先</b>。</div>
     </div>
   </div>
 
