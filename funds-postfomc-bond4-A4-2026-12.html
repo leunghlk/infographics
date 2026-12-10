@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>議息之後 · 債券基金部署對策 四隻純債一頁通（A4）</title>
+<style>
+  :root{
+    --surface:#ffffff; --page:#f2f3f5;
+    --ink:#101114; --ink2:#4d5157; --ink3:#8a8d92;
+    --line:#e3e4e7;
+    --f1:#1baf7a; /* SUPRA Manulife green */
+    --f2:#2a78d6; /* HSBC ultra short blue */
+    --f3:#00838f; /* HSBC short duration teal */
+    --f4:#eb6834; /* PIMCO Income II orange */
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:var(--page);}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    color:var(--ink); line-height:1.35;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .sheet{
+    width:297mm; min-height:209mm; margin:6mm auto; background:var(--surface);
+    padding:3mm 6mm 1mm; box-shadow:0 2px 14px rgba(0,0,0,.10);
+    display:flex; flex-direction:column; gap:1.0mm;
+  }
+  @media print{
+    body{background:#fff;}
+    .sheet{margin:0; box-shadow:none; width:auto; min-height:auto;}
+    @page{size:A4 landscape; margin:3mm 4mm;}
+  }
+  @page{size:A4 landscape; margin:3mm 4mm;}
+
+  /* header */
+  .hd{display:flex; justify-content:space-between; align-items:flex-end; border-bottom:2.5px solid var(--ink); padding-bottom:1.2mm;}
+  .hd h1{font-size:14.5px; font-weight:800;}
+  .hd .sub{font-size:8px; color:var(--ink2); margin-top:.5mm;}
+  .hd .asof{font-size:7.2px; color:var(--ink3); text-align:right; line-height:1.45;}
+
+  /* 息口 strip */
+  .fomc{background:#101623; color:#e8ecf3; border-radius:2mm; padding:1.1mm 3mm; font-size:7.7px; line-height:1.45;}
+  .fomc b{color:#ffd66e; font-weight:800;}
+  .fomc .t{color:#9ec5f4; font-weight:800; margin-right:2mm;}
+  .thesis{background:#e9f6ef; border:1px solid #bfe4d2; border-radius:2mm; padding:1mm 3mm; font-size:7.7px; line-height:1.45; color:#12432e;}
+  .thesis b{font-weight:800;}
+  .thesis .tt{font-weight:800; margin-right:1.5mm;}
+
+  .cols{display:grid; grid-template-columns:repeat(4,1fr); gap:2.4mm; flex:1;}
+  .col{border:1px solid var(--line); border-radius:3mm; overflow:hidden; display:flex; flex-direction:column;}
+  .chead{background:color-mix(in srgb,var(--c) 8%,#fff); border-top:1.4mm solid var(--c); padding:1.4mm 2.6mm 1.2mm; min-height:66px;}
+  .chead .house{font-size:7px; color:var(--ink3); text-transform:uppercase; letter-spacing:.05em;}
+  .chead .nm{font-size:11.5px; font-weight:800; line-height:1.18; margin-top:.3mm;}
+  .chead .meta{font-size:7.2px; color:var(--ink2); margin-top:.6mm; line-height:1.42;}
+  .chead .meta b{color:var(--ink3); font-weight:600;}
+
+  .tag{margin:.9mm 2.6mm 0; font-size:8.2px; font-weight:700; line-height:1.3;
+    background:color-mix(in srgb,var(--c) 10%,#fff); border-radius:2mm; padding:.8mm 2mm;}
+
+  .blk{padding:1mm 2.6mm 0;}
+  .blk h3{font-size:6.8px; font-weight:700; color:var(--ink3); text-transform:uppercase; letter-spacing:.06em; margin-bottom:.6mm;}
+  .rets{min-height:36px;}
+  .cal{min-height:52px;}
+  .b-chips{min-height:22px;}
+  .b-pay{min-height:112px;}
+  .deploy{min-height:102px;}
+  .fit{min-height:60px;}
+
+  /* returns strip: 4 cells */
+  .rets{display:grid; grid-template-columns:repeat(4,1fr); gap:1mm; text-align:center;}
+  .ret{background:#fafafa; border:1px solid var(--line); border-radius:1.5mm; padding:.4mm 0 .5mm;}
+  .ret .l{font-size:6.5px; color:var(--ink3);}
+  .ret .v{font-size:10.5px; font-weight:800; margin-top:.2mm;}
+  .ret .v.na{color:var(--ink3); font-weight:600; font-size:8.5px;}
+  .ret .v.na small{display:block; font-size:5.8px; font-weight:400; color:var(--ink3); margin-top:.2mm;}
+
+  /* 曆年表現（2022 三殺 highlight） */
+  .ytab{display:grid; grid-template-columns:repeat(4,1fr); gap:1mm; text-align:center;}
+  .ytab .yl{font-size:6.4px; color:var(--ink3); padding-bottom:.2mm;}
+  .ytab .yl.y22{color:#8a2a2a; font-weight:800;}
+  .ytab .yv{font-size:9px; font-weight:700; background:#fafafa; border:1px solid var(--line); border-radius:1.5mm; padding:.3mm 0 .4mm;}
+  .ytab .yv.y22{background:#fbe9e9; border-color:#d9a0a0; color:#8a2a2a;}
+  .ytab .yv.na{color:var(--ink3); font-weight:600; font-size:8px;}
+  .ytab .ynote{grid-column:1/-1; font-size:5.8px; color:var(--ink3); text-align:left; margin-top:.2mm; line-height:1.2;}
+
+  .chips{display:flex; gap:1.1mm; flex-wrap:wrap; white-space:nowrap;}
+  .chip{font-size:7.6px; border:1px solid var(--line); border-radius:99px; padding:.4mm 1.6mm; color:var(--ink2); font-variant-numeric:tabular-nums;}
+  .chip b{color:var(--ink); font-weight:700;}
+  .chip.best{border-color:color-mix(in srgb,var(--c) 55%,transparent); background:color-mix(in srgb,var(--c) 8%,#fff); font-weight:700;}
+  .chip.warn{border-color:#d9a0a0; background:#fbe9e9; color:#8a2a2a;}
+
+  .pay{display:flex; align-items:baseline; justify-content:space-between; margin-bottom:.7mm;}
+  .pay .v{font-size:12.5px; font-weight:800;}
+  .pay .v small{font-size:7.2px; font-weight:600;}
+  .pay .r{font-size:7.4px; color:var(--ink2); text-align:right; line-height:1.35;}
+  .pay .r b{font-size:10px; color:var(--ink); font-weight:800;}
+  .krow{display:flex; justify-content:space-between; align-items:baseline; font-size:8.2px; padding:.35mm 0; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums; gap:2mm;}
+  .krow:last-of-type{border-bottom:none;}
+  .krow b{color:var(--ink2); font-weight:600; font-size:7.6px; flex:none;}
+  .cover{font-size:7.2px; line-height:1.3; border-radius:1.8mm; padding:.7mm 1.8mm; margin-top:.7mm;}
+  .cover.good{background:#e9f6e9;}
+  .cover.mid{background:#fdf3dc;}
+  .cover.bad{background:#fbe9e9;}
+  .cover b{font-weight:800;}
+
+  /* 部署 verdict */
+  .deploy{border-top:1px dashed #c9cbd0; margin:1mm 2.6mm 0; padding:.8mm 0 .5mm;}
+  .deploy h3{font-size:6.9px; font-weight:700; color:var(--ink3); text-transform:uppercase; letter-spacing:.07em; margin-bottom:.6mm;}
+  .drow{display:flex; gap:1.4mm; font-size:7.3px; line-height:1.3; padding:.3mm 0;}
+  .drow .lab{flex:none; width:9mm; text-align:center; font-size:6.6px; font-weight:800; border-radius:1mm; padding:.3mm 0; height:fit-content; margin-top:.2mm;}
+  .drow.hold .lab{background:#e9f6e9; color:#0a5c0a;}
+  .drow.sw .lab{background:#e8f0fb; color:#1e4f9c;}
+  .drow.new .lab{background:color-mix(in srgb,var(--c) 14%,#fff); color:color-mix(in srgb,var(--c) 60%,#000);}
+  .drow.tim .lab{background:#fdf3dc; color:#7a5800;}
+  .drow .tx{color:var(--ink2);}
+  .drow .tx b{color:var(--ink); font-weight:700;}
+
+  .fit{margin-top:auto; border-top:1px solid var(--line); padding:.9mm 2.6mm 1mm; font-size:7.3px; line-height:1.3;}
+  .fit div{padding:.2mm 0;}
+  .fit .lab{display:inline-block; font-weight:800; font-size:6.8px; border-radius:1mm; padding:.2mm 1.3mm; margin-right:1.3mm; vertical-align:.3mm;}
+  .fit .ok .lab{background:#e9f6e9; color:#0a5c0a;}
+  .fit .watch .lab{background:#fdf3dc; color:#7a5800;}
+  .fit .watch{color:var(--ink2);}
+
+  /* 策略板 */
+  .board{display:grid; grid-template-columns:1fr 1fr 1fr; gap:2.4mm;}
+  .box{border:1px solid var(--line); background:#fafafa; border-radius:2mm; padding:1mm 2.6mm .9mm; font-size:7.5px; line-height:1.36; color:var(--ink2);}
+  .box h3{font-size:7.4px; font-weight:800; color:var(--ink); margin-bottom:.7mm;}
+  .box h3 span{color:var(--ink3); font-weight:600; font-size:6.6px;}
+  .box .li{padding:.3mm 0; border-bottom:1px solid var(--line);}
+  .box .li:last-child{border-bottom:none;}
+  .box b{color:var(--ink); font-weight:700;}
+  .box .g{color:#0a5c0a; font-weight:800;}
+  .box .o{color:#7a5800; font-weight:800;}
+  .box .r{color:#8a2a2a; font-weight:800;}
+
+  .ft{border-top:1px solid var(--line); padding-top:.6mm; font-size:5.5px; color:var(--ink3); line-height:1.19; columns:3; column-gap:4mm;}
+</style>
+</head>
+<body>
+<div class="ig-nav" style="background:#1a1d23;padding:8px 16px;display:flex;gap:16px;align-items:center;font-family:system-ui,-apple-system,sans-serif;font-size:12.5px;flex-wrap:wrap">
+  <a href="https://leunghlk.github.io/infographics/" style="color:#9ec5f4;text-decoration:none;font-weight:700">📐 Infographics 入口</a>
+  <a href="https://leunghlk.github.io/infographics/funds-postfomc-bond4-A4-2026-12.html" style="color:#ffffff;text-decoration:none">議息後債基部署 A4</a>
+  <a href="https://leunghlk.github.io/infographics/funds-bond4-1pager-A4-2026-11.html" style="color:#9ca3af;text-decoration:none">債券五隻部署（11 月）</a>
+  <a href="https://leunghlk.github.io/infographics/funds-lowvol-income-1pager-A4-2026-11.html" style="color:#9ca3af;text-decoration:none">低波動四強 A4</a>
+  <span style="color:#6b7280;margin-left:auto">2026-12-10</span>
+</div>
+<script>
+(function(){try{if(window.self!==window.top){var n=document.querySelector(".ig-nav");if(n)n.style.display="none";}}catch(e){}})();
+</script><style>@media print{.ig-nav{display:none!important}}</style>
+<div class="sheet">
+
+  <div class="hd">
+    <div>
+      <h1>議息之後 · 債券基金部署對策 — 四隻純債一頁通</h1>
+      <div class="sub">宏利超國家債券 SUPRA ／ 匯豐超短期債券 ／ 匯豐環球短存續期債券 AM2 ／ PIMCO GIS 收益基金 II — 表現・風險・收息・費用・部署對策</div>
+    </div>
+    <div class="asof">平台回報截至 2026-11-30 · NAV 2026-12-09 · 波動／Sharpe 為 3 年（至 2026-11-30）<br>存續期／YTM／評級：factsheet 2026-09-30 · 息口：2026-12-10 晨（FOMC 12/9 決議）</div>
+  </div>
+
+  <div class="fomc">
+    <span class="t">📊 議息結果</span>
+    FOMC 12/9：一致通過（12:0）<b>加息 0.25 厘 → 4.00–4.25%</b>｜SEP 中位數：<b>2027 年再加 0.50 厘</b>＝「更高更久」寫進官方路徑｜
+    <b>10Y 4.94%</b>（決議日 −7bp，三日來首度收於 5 厘下＝市場開始定價 2027–28 轉鴿）｜今日 11 月 CPI（預期 3.7%／核心 2.9%）＝會後首個定價變數
+  </div>
+
+  <div class="thesis">
+    <span class="tt">🎯 核心框架</span>
+    債基屬方向風險產品：<b>持有年期達到存續期，便等同鎖定現時起息收益率（start yield）</b>。10Y 由 5.08% 連落至 4.94%＝Δy 轉負＝<b>票息開始跑贏價格損失</b>——與 2023 年劇本一致：無須減息，收益率企穩便有回報；最痛階段（10Y 一度觸及 5.3%）已經過去。
+    <b>持有客毋須恐慌沽出、新錢分注入場、短錢行超短債／CD。</b>
+  </div>
+
+  <div class="cols">
+
+    <!-- ============ SUPRA ============ -->
+    <div class="col" style="--c:var(--f1)">
+      <div class="chead">
+        <div class="house">Manulife Investments 宏利投資</div>
+        <div class="nm">宏利超國家債券基金 SUPRA</div>
+        <div class="meta"><b>首發認購期 2026-12-14 至 2027-01-13</b> · 風險級別 <b>1</b> · 美元<br>超國家債券（AAA 多邊機構）· 成立 2027-01-13 · 首派 2027-01-29</div>
+      </div>
+      <div class="tag">新上架：AAA 底層 × 目標 6 厘月派 × 2.5 年短存續</div>
+
+      <div class="blk rets">
+        <div class="rets">
+          <div class="ret"><div class="l">3 年累積*</div><div class="v">~+18%</div></div>
+          <div class="ret"><div class="l">3 年波幅*</div><div class="v">~4%</div></div>
+          <div class="ret"><div class="l">到期收益率</div><div class="v">6.11%</div></div>
+          <div class="ret"><div class="l">目標派息</div><div class="v">6.00%</div></div>
+        </div>
+      </div>
+
+      <div class="blk cal">
+        <h3>曆年表現（%）</h3>
+        <div class="ytab">
+          <div class="yl y22">2022</div><div class="yl">2023</div><div class="yl">2024</div><div class="yl">2025</div>
+          <div class="yv y22 na">—</div><div class="yv na">—</div><div class="yv na">—</div><div class="yv na">—</div>
+          <div class="ynote">*均為模擬組合數據；新基金無實際業績、無單年曆年數</div>
+        </div>
+      </div>
+
+      <div class="blk b-chips">
+        <div class="chips">
+          <span class="chip best">AAA · 40 年違約 <b>0%</b></span>
+          <span class="chip"><b>9</b> 種派息貨幣</span>
+        </div>
+      </div>
+
+      <div class="blk b-pay">
+        <h3>收息條件（目標派息率 · 發行商資料）</h3>
+        <div class="pay"><span class="v">6.00%<small> 目標</small></span><span class="r">YTM <b>6.11%</b>（模擬組合）<br><span style="font-size:6.8px">美元／港元／人民幣對沖等 9 類</span></span></div>
+        <div class="krow"><b>平均信貸評級</b><span>AAA（世銀／IFC／亞開行）</span></div>
+        <div class="krow"><b>有效存續期*</b><span>2.48 年（模擬組合）</span></div>
+        <div class="krow"><b>管理費</b><span>目前 1.00%／認購費 最高 5%¹</span></div>
+        <div class="cover mid"><b>貼線*</b> — YTM 6.11% ≈ 目標派 6.00%：派息有收益率支持（非「派息即還本」結構）；扣管理費後覆蓋約 −0.9pp，實際待成立後落實</div>
+      </div>
+
+      <div class="deploy">
+        <h3>議息後部署</h3>
+        <div class="drow hold"><span class="lab">持有</span><span class="tx">不適用——IPO 新基金（2027-01-13 才成立，無既有持貨客）</span></div>
+        <div class="drow sw"><span class="lab">換馬</span><span class="tx"><b>安聯浮息 U45707 等派息工具的換馬首選</b>：同為月派約 6 厘，但派息由 6.11% YTM 支持</span></div>
+        <div class="drow new"><span class="lab">新錢</span><span class="tx">1–3 年資金、要 AAA 乾淨底層＋6 厘月息的<b>首選</b>（怕再加息：d 2.48 × +50bp ≈ −1.2% NAV，兩個月息已補返）</span></div>
+        <div class="drow tim"><span class="lab">時機</span><span class="tx"><b>首發期 12-14 至 1-13 內認購</b>——2027 年仍存再加息風險前鎖定 6.11% 起息收益率；發售期 1-13 截止</span></div>
+      </div>
+
+      <div class="fit">
+        <div class="ok"><span class="lab">適合</span>風險 1–2 級收息客——要 AAA「穩中求勝」；嫌定存息低；安聯浮息轉倉客；人民幣派息客（CNH 對沖類）</div>
+        <div class="watch"><span class="lab">留意</span>模擬數據非實際業績；派息非保證、可從資本支付；對沖類別含對沖成本；基金非存款不受存保</div>
+      </div>
+    </div>
+
+    <!-- ============ 超短債 ============ -->
+    <div class="col" style="--c:var(--f2)">
+      <div class="chead">
+        <div class="house">HSBC GAM 匯豐環球投資基金</div>
+        <div class="nm">匯豐超短期債券 PM2（港元月派）</div>
+        <div class="meta">U45242 · 風險級別 <b>1</b> · ★★★★★ · 規模 <b>US$89.3 億</b> · NAV 9.939<br>美元債券 — 超短期 · 2021-07 成立 · 月派現金</div>
+      </div>
+      <div class="tag">現金加強版：加息環境內隨時泊，2022 唯一正回報</div>
+
+      <div class="blk rets">
+        <div class="rets">
+          <div class="ret"><div class="l">YTD</div><div class="v">+3.63%</div></div>
+          <div class="ret"><div class="l">1 年</div><div class="v">+4.06%</div></div>
+          <div class="ret"><div class="l">3 年年化</div><div class="v">+4.94%</div></div>
+          <div class="ret"><div class="l">5 年年化</div><div class="v">+4.33%</div></div>
+        </div>
+      </div>
+
+      <div class="blk cal">
+        <h3>曆年表現（%）</h3>
+        <div class="ytab">
+          <div class="yl y22">2022</div><div class="yl">2023</div><div class="yl">2024</div><div class="yl">2025</div>
+          <div class="yv y22">+1.29</div><div class="yv">+6.17</div><div class="yv">+5.38</div><div class="yv">+5.11</div>
+          <div class="ynote">2022 股匯債三殺（Fed 年內 +525bp）：全組唯一錄得正回報</div>
+        </div>
+      </div>
+
+      <div class="blk b-chips">
+        <div class="chips">
+          <span class="chip best">波動 <b>0.51%</b> 最低</span>
+          <span class="chip">Sharpe <b>0.68</b></span>
+          <span class="chip best">52W <b>−0.9%</b></span>
+        </div>
+      </div>
+
+      <div class="blk b-pay">
+        <h3>收息條件（派息率 · 恒生 FSM）</h3>
+        <div class="pay"><span class="v">4.09%</span><span class="r">組合 YTM <b>4.92%</b><br><span style="font-size:6.8px">HKD 0.0351／月（11-25 除息）</span></span></div>
+        <div class="krow"><b>平均信貸評級</b><span>~A（IG 佔 99.5%）</span></div>
+        <div class="krow"><b>有效存續期</b><span>0.40 年（2 年國債期貨調節）</span></div>
+        <div class="krow"><b>管理費</b><span>0.30%／認購費 最高 3%</span></div>
+        <div class="cover good"><b>息覆蓋派息 +0.53pp</b> — YTM 4.92% &gt; 費 0.30% + 派 4.09%：覆蓋全組最乾淨；加息落地後新買入票息滾升</div>
+      </div>
+
+      <div class="deploy">
+        <h3>議息後部署</h3>
+        <div class="drow hold"><span class="lab">持有</span><span class="tx"><b>照收</b>——存續期 0.40 年對再加息近乎免疫，續做息隨加息重設向上</span></div>
+        <div class="drow sw"><span class="lab">換馬</span><span class="tx">無須換馬；資金年期超過 12 個月才轉出（轉短存續期／SUPRA 收更高息）</span></div>
+        <div class="drow new"><span class="lab">新錢</span><span class="tx">12 個月內短錢<b>首選泊位</b>（彈性版定存）；完全怕波動客的純債答案</span></div>
+        <div class="drow tim"><span class="lab">時機</span><span class="tx"><b>隨時可買，無擇時需要</b>——加息環境內票息一路滾升；唔使等</span></div>
+      </div>
+
+      <div class="fit">
+        <div class="ok"><span class="lab">適合</span>12 個月內短錢泊位；風險 1 級、連小波動都不接受的收息客</div>
+        <div class="watch"><span class="lab">留意</span>息比長債低 1–4 厘——泊位非財富引擎，長錢全泊會蝕息差</div>
+      </div>
+    </div>
+
+    <!-- ============ 短存續期 AM2 ============ -->
+    <div class="col" style="--c:var(--f3)">
+      <div class="chead">
+        <div class="house">HSBC GAM 匯豐環球投資基金</div>
+        <div class="nm">匯豐環球短存續期債券 AM2（港元月派）</div>
+        <div class="meta">U45302 · 風險級別 <b>1</b> · ★★★ · 規模 <b>US$46.7 億</b> · NAV 9.348<br>環球短存續期債券 · 2018-12 成立 · 月派現金</div>
+      </div>
+      <div class="tag">「怕再加息」的第一選：d 2.45 × 7 年實績</div>
+
+      <div class="blk rets">
+        <div class="rets">
+          <div class="ret"><div class="l">YTD</div><div class="v">+2.38%</div></div>
+          <div class="ret"><div class="l">1 年</div><div class="v">+2.88%</div></div>
+          <div class="ret"><div class="l">3 年年化</div><div class="v">+4.91%</div></div>
+          <div class="ret"><div class="l">5 年年化</div><div class="v">+2.78%</div></div>
+        </div>
+      </div>
+
+      <div class="blk cal">
+        <h3>曆年表現（%）</h3>
+        <div class="ytab">
+          <div class="yl y22">2022</div><div class="yl">2023</div><div class="yl">2024</div><div class="yl">2025</div>
+          <div class="yv y22">−5.46</div><div class="yv">+6.65</div><div class="yv">+4.97</div><div class="yv">+5.57</div>
+          <div class="ynote">2022 後翌年 +6.65% 全數修復——短存續期回彈快</div>
+        </div>
+      </div>
+
+      <div class="blk b-chips">
+        <div class="chips">
+          <span class="chip best">波動 <b>1.93%</b></span>
+          <span class="chip">Sharpe <b>0.15</b></span>
+          <span class="chip">52W <b>−3.1%</b></span>
+        </div>
+      </div>
+
+      <div class="blk b-pay">
+        <h3>收息條件（派息率 · 恒生 FSM）</h3>
+        <div class="pay"><span class="v">5.06%</span><span class="r">組合 YTM <b>5.35%</b><br><span style="font-size:6.8px">HKD 0.0406／月（11-25 除息）</span></span></div>
+        <div class="krow"><b>平均信貸評級</b><span>A−／BBB+（benchmark AA−／A+）</span></div>
+        <div class="krow"><b>有效存續期</b><span>2.45 年</span></div>
+        <div class="krow"><b>管理費</b><span>0.50%／認購費 最高 3%</span></div>
+        <div class="cover mid"><b>覆蓋貼線 −0.21pp</b> — YTM 5.35 − 費 0.50 − 派 5.06 微負：靠收益率兌現補足；Δy 轉負後覆蓋順勢回正中</div>
+      </div>
+
+      <div class="deploy">
+        <h3>議息後部署</h3>
+        <div class="drow hold"><span class="lab">持有</span><span class="tx"><b>照收</b>——揸夠 2.45 年鎖定 start yield；Δy 轉負＝carry 開始贏返</span></div>
+        <div class="drow sw"><span class="lab">換馬</span><span class="tx"><b>長債基減敏承接位</b>：持長存續期債基（Amundi／富蘭克林等）可拆一半轉入；亦為要實績派息的浮息轉倉替代</span></div>
+        <div class="drow new"><span class="lab">新錢</span><span class="tx">1–3 年怕波動純債客<b>首選之一</b>——要 7 年實績揀此、要 AAA 揀 SUPRA</span></div>
+        <div class="drow tim"><span class="lab">時機</span><span class="tx"><b>即日起分注</b>——10Y 5.20／5.45 為預設加注位；+50bp情境 NAV 僅約 −1.2%</span></div>
+      </div>
+
+      <div class="fit">
+        <div class="ok"><span class="lab">適合</span>1–3 年資金、想入債但怕再加息的純債客（風險 1 級）</div>
+        <div class="watch"><span class="lab">留意</span>覆蓋貼線；開年若再加息 NAV 會震（短存續期震得淺、回彈快）</div>
+      </div>
+    </div>
+
+    <!-- ============ PIMCO Income II ============ -->
+    <div class="col" style="--c:var(--f4)">
+      <div class="chead">
+        <div class="house">PIMCO 品浩</div>
+        <div class="nm">PIMCO GIS 收益基金 II E類（港元月派）</div>
+        <div class="meta">U50021 · 風險級別 <b>2</b> · ★★★ · 規模 <b>US$4.8 億</b> · NAV 8.28<br>環球債券（多元收益）· 2021-01 成立 · 月派現金</div>
+      </div>
+      <div class="tag">start yield 8.65% 全場最高——代價＝7.5 年存續期</div>
+
+      <div class="blk rets">
+        <div class="rets">
+          <div class="ret"><div class="l">YTD</div><div class="v na">−1.68%</div></div>
+          <div class="ret"><div class="l">1 年</div><div class="v na">−1.08%</div></div>
+          <div class="ret"><div class="l">3 年年化</div><div class="v">+4.62%</div></div>
+          <div class="ret"><div class="l">5 年年化</div><div class="v">+1.94%</div></div>
+        </div>
+      </div>
+
+      <div class="blk cal">
+        <h3>曆年表現（%）</h3>
+        <div class="ytab">
+          <div class="yl y22">2022</div><div class="yl">2023</div><div class="yl">2024</div><div class="yl">2025</div>
+          <div class="yv y22">−8.46</div><div class="yv">+7.47</div><div class="yv">+2.92</div><div class="yv">+9.55</div>
+          <div class="ynote">2022 深傷（d 7.51 直接食加息）——但 2023 +7.47 兩年收復</div>
+        </div>
+      </div>
+
+      <div class="blk b-chips">
+        <div class="chips">
+          <span class="chip">波動 <b>4.62%</b></span>
+          <span class="chip warn">Sharpe <b>0.02</b></span>
+          <span class="chip warn">52W <b>−8.3%</b> 最深</span>
+        </div>
+      </div>
+
+      <div class="blk b-pay">
+        <h3>收息條件（派息率 · 恒生 FSM）</h3>
+        <div class="pay"><span class="v">6.32%</span><span class="r">組合 YTM <b>8.65%</b> 全場最高<br><span style="font-size:6.8px">HKD 0.0437／月（11-25 除息）</span></span></div>
+        <div class="krow"><b>平均信貸評級</b><span>A+（高收益債僅 1.6%）</span></div>
+        <div class="krow"><b>有效存續期</b><span>7.51 年（benchmark 5.77）</span></div>
+        <div class="krow"><b>管理費</b><span>1.45%／認購費 最高 5%</span></div>
+        <div class="cover good"><b>息覆蓋派息 +0.88pp</b> — YTM 8.65 − 費 1.45 − 派 6.32 仍正數；惟章程明載股息將從基金資本中扣除，條款警示全組最重</div>
+      </div>
+
+      <div class="deploy">
+        <h3>議息後部署</h3>
+        <div class="drow hold"><span class="lab">持有</span><span class="tx"><b>照收</b>——start YTM 8.65% 為全組最高；2022 式災難（年內 +525bp）非基準情境，2026–27 屬 +25~50bp 震盪</span></div>
+        <div class="drow sw"><span class="lab">換馬</span><span class="tx">怕開年再加息：<b>拆一半入短存續期／SUPRA 減敏</b>；完全沽出＝放棄全組最高起息收益率</span></div>
+        <div class="drow new"><span class="lab">新錢</span><span class="tx"><b>3 年以上收息錢第二注主力</b>——今日落 1/2，10Y 5.20／5.45 落其餘</span></div>
+        <div class="drow tim"><span class="lab">時機</span><span class="tx"><b>分注、不一炮過</b>：今日起半倉→10Y 5.20 加 1/3→5.45 落尾注；start yield 愈高＝未來回報愈高</span></div>
+      </div>
+
+      <div class="fit">
+        <div class="ok"><span class="lab">適合</span>3 年以上收息錢、要最高 start yield、接受 7.5 年利率敏感度的收息客（風險 2 級）</div>
+        <div class="watch"><span class="lab">留意</span>機構 MBS 為主力（FNMA 30YR）；開年再加息＝全組 NAV 波動最大一隻（d 7.51 × +50bp ≈ −3.7%）</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="board">
+    <div class="box">
+      <h3>① 新錢買邊隻 —— 跟錢年期分流</h3>
+      <div class="li"><b>&lt;12 個月</b> → <span class="g">超短債 U45242</span>／6M CD——唔好掂任何存續期基金</div>
+      <div class="li"><b>1–3 年</b> → <span class="g">SUPRA</span>（要 AAA＋6 厘月息）／<span class="g">短存續期 U45302</span>（要 7 年實績）</div>
+      <div class="li"><b>≥3 年</b> → <span class="g">PIMCO 收益 II 分注</span>——start YTM 8.65% 全場最高</div>
+      <div class="li" style="color:var(--ink3);font-size:7.2px">大額（WEM）：3 年期投資級銀行直債 ~5.7–5.9% 照舊肚臍位</div>
+    </div>
+    <div class="box">
+      <h3>② 三注時刻表 —— 議息後入場節奏</h3>
+      <div class="li"><b>第 1 注（10 月）</b>✓ 已落——捱過 10Y 摸 5.3x 浮虧段</div>
+      <div class="li"><b>第 2 注 ＝ 議息落地 ＝ 而家</b>：<span class="g">10Y 4.94% 且 Δy 轉負</span>——今日落 1/2、12 月底／1 月季檢落 1/2</div>
+      <div class="li"><b>第 3 注（pre-commit）</b>：<span class="o">10Y 5.20 落 1/3、5.45 落尾注</span>——分注唔係胆小，係為 5.3x tail 買保險</div>
+      <div class="li" style="color:var(--ink3);font-size:7.2px">盯兩個數：今日 CPI（3.7%／2.9%）＋季度發債表</div>
+    </div>
+    <div class="box">
+      <h3>③ 長揸收息客 —— 洗唔洗沽？</h3>
+      <div class="li"><b>四隻之內冇一隻要沽</b>：揸夠存續期年數＝鎖定 start yield；覆蓋正（超短／PIMCO II）＋貼線（短存續）照收</div>
+      <div class="li"><b>唯一要換出＝結構性派本工具</b>（安聯浮息 U45707，不在本頁）：派 6% 賺 ~4%——換 <span class="g">SUPRA／U45302</span>；話術：「賬面差額大部分係已落袋本金，唔係新虧損」</div>
+      <div class="li">持長債基怕開年再加息：<span class="g">拆半減敏</span>，唔使全沽</div>
+    </div>
+  </div>
+
+  <div class="ft">
+    重要資料 — 回報為過往表現，未必代表未來表現，並非未來回報指引。平台回報（YTD／1 年／3／5 年年化及曆年）為恒生基金平台口徑，截至 2026-11-30（2026-12-09 抓取）；波動及 Sharpe 為平台 3 年口徑（至 2026-11-30）；52 週回撤按 2026-12-09 NAV 對 52 週高位計算。有效存續期／到期收益率（YTM，費用前）／平均信貸評級為各基金 factsheet 2026-09-30 口徑（PIMCO 為 PIMCO 恒生版 factsheet 2026-09-30，YTM 為基金整體、基準貨幣口徑）。派息率按恒生 FSM 最新月度分派年化（除息日 2026-11-25）：覆蓋＝YTM −管理費 −派息率，僅供比較參考。派息不保證，各基金條款均可從收益或資本中支付——從資本支付等同退回部分原有投資，可令每股資產淨值即時減少；PIMCO GIS 收益基金 II 章程明載股息將從基金的資本中扣除；正派息率不代表正總回報。¹SUPRA 首次認購費上限 5% 為分銷行收費上限，基金層面目前收取 0%；管理費目前每年 1%，發行商可在通知後調整。*SUPRA 欄所有數據（3 年累積約 +18%、波幅約 4%、YTM 6.11%、存續期 2.48 年、目標派息 6%）均為發行商模擬組合資料（2026-12）——基金尚未成立（成立日 2027-01-13），無實際業績紀錄，模擬數據非實際表現亦非保證；目標派息非保證、可從資本支付；對沖貨幣類別涉及對沖成本。息口數據（FOMC 2026-12-09 決議、SEP、10Y 4.937%、CPI 預期）出 2026-12-10 晨市場簡報（彭博等）；「第 2／3 注」等入場節奏為一般部署框架示例，須按客戶自身風險承受能力及流動性需要調整。基金可使用金融衍生工具（本頁匯豐超短期債券以國債期貨調節存續期），涉對手方、流通性及波動風險；風險級別為恒生平台 1–5 級內部評估。基金非存款、不受存款保障計劃保障。本頁於 2026-12-10 更新，僅供客戶參考，並非投資建議或要約；認購前請參閱基金章程、產品資料概要（KFS）及 SUPRA 官方發售文件，條款以正式文件為準。
+  </div>
+</div>
+
+<a class="kbadge" href="https://leunghlk.github.io/all-in-one/" title="leungkathy · 返回主頁"
+   style="position:fixed;bottom:16px;right:16px;z-index:60;width:36px;height:36px;background:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.18);text-decoration:none;font:italic 300 21px/1 'Brush Script MT','Segoe Script',cursive;color:#2563eb">k</a>
+<style>@media print{.kbadge,.jpgbtn{display:none!important}}</style>
+<script>
+function exportJPG(btn){
+  var target=document.querySelector('.sheet')||document.querySelector('.wrap');
+  if(!target||!window.modernScreenshot){alert('匯出元件未載入，請檢查網絡後重試');return;}
+  btn.disabled=true;var t=btn.textContent;btn.textContent='⏳ 匯出中…';
+  var k=document.createElement('div');
+  k.textContent='k';
+  k.style.cssText="position:absolute;right:8mm;bottom:2mm;z-index:9;font:italic 300 36px/1 'Brush Script MT','Segoe Script',cursive;color:#2563eb;pointer-events:none;";
+  var prevPos=target.style.position, prevPad=target.style.paddingBottom;
+  if(getComputedStyle(target).position==='static') target.style.position='relative';
+  target.style.paddingBottom='13mm';
+  target.appendChild(k);
+  function done(){ k.remove(); target.style.position=prevPos; target.style.paddingBottom=prevPad; }
+  function restore(){ done(); btn.textContent=t; btn.disabled=false; }
+  function fname(){ return (document.title.replace(/[^\w一-鿿-]+/g,'-').replace(/-+/g,'-'))+'.jpg'; }
+  var rg=target.getBoundingClientRect(), MAXPX=16000000;
+  var sc=2; if(rg.width*rg.height*4>MAXPX) sc=Math.max(1,Math.sqrt(MAXPX/(rg.width*rg.height)));
+  function overlay(blob,name){
+    var u=URL.createObjectURL(blob);
+    var o=document.createElement('div');
+    o.style.cssText='position:fixed;inset:0;z-index:99999;background:rgba(10,12,16,.88);display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px;overflow:auto;';
+    var tip=document.createElement('div');
+    tip.style.cssText='color:#fff;font:600 14px/1.5 -apple-system,system-ui,sans-serif;text-align:center;';
+    tip.innerHTML='長按下面張圖 → 揀「<b>加入照片</b>」即可貯入相簿<br><span style="font-size:12px;opacity:.65">（或撳「下載」存入檔案 App）</span>';
+    var img=new Image(); img.src=u; img.style.cssText='max-width:100%;background:#fff;box-shadow:0 6px 28px rgba(0,0,0,.5);';
+    var bar=document.createElement('div'); bar.style.cssText='display:flex;gap:10px;';
+    var dl=document.createElement('a'); dl.href=u; dl.download=name; dl.textContent='⬇ 下載';
+    dl.style.cssText='background:#2563eb;color:#fff;font:700 14px -apple-system,system-ui,sans-serif;padding:10px 18px;border-radius:9px;text-decoration:none;';
+    var cl=document.createElement('button'); cl.textContent='✕ 關閉';
+    cl.style.cssText='background:#374151;color:#fff;font:700 14px -apple-system,system-ui,sans-serif;padding:10px 18px;border-radius:9px;border:none;';
+    cl.onclick=function(){ o.remove(); URL.revokeObjectURL(u); };
+    bar.appendChild(dl); bar.appendChild(cl);
+    o.appendChild(tip); o.appendChild(img); o.appendChild(bar);
+    document.body.appendChild(o);
+  }
+  function deliver(url,name){
+    fetch(url).then(function(r){return r.blob();}).then(function(blob){
+      var file=null; try{ file=new File([blob],name,{type:'image/jpeg'}); }catch(e){}
+      var touch=(navigator.maxTouchPoints>0)||/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
+      if(file&&touch&&navigator.canShare&&navigator.canShare({files:[file]})){
+        navigator.share({files:[file],title:name}).then(function(){ restore(); })
+        .catch(function(err){
+          if(err&&err.name==='AbortError'){ restore(); return; }
+          overlay(blob,name); restore();
+        });
+        return;
+      }
+      var u=URL.createObjectURL(blob);
+      var a=document.createElement('a'); a.href=u; a.download=name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(u); },4000);
+      if(touch&&/iP(hone|ad|od)/.test(navigator.userAgent)){ overlay(blob,name); }
+      else restore();
+    }).catch(function(e){ restore(); alert('匯出失敗：'+(e&&e.message||e)); });
+  }
+  modernScreenshot.domToJpeg(target,{scale:sc,quality:0.92,backgroundColor:'#ffffff'})
+  .then(function(url){ done(); deliver(url,fname()); })
+  .catch(function(e){
+    if(sc>1){
+      modernScreenshot.domToJpeg(target,{scale:1,quality:0.9,backgroundColor:'#ffffff'})
+      .then(function(url){ done(); deliver(url,fname()); })
+      .catch(function(e2){ restore(); alert('匯出失敗：'+(e2&&e2.message||e2)); });
+    }else{ restore(); alert('匯出失敗：'+(e&&e.message||e)); }
+  });
+}
+</script>
+<script type="module">
+  import { domToJpeg } from "https://cdn.jsdelivr.net/npm/modern-screenshot@4/dist/index.mjs";
+  window.modernScreenshot = { domToJpeg };
+  var b=document.createElement('button');b.textContent='📸 匯出 JPEG';b.onclick=function(){exportJPG(b)};
+  b.className='jpgbtn';
+  b.style.cssText='position:fixed;top:60px;right:18px;z-index:60;background:#2563eb;color:#fff;border:none;border-radius:10px;padding:10px 16px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(37,99,235,.4);font-family:inherit';
+  document.body.appendChild(b);
+</script>
+<script>
+(function(){
+  function go(){
+    try{
+      var sw=Math.min(window.screen.width, window.innerWidth||window.screen.width);
+      var w=Math.max(document.documentElement.scrollWidth, document.body?document.body.scrollWidth:0);
+      var m=document.querySelector('meta[name="viewport"]');
+      if(!m||w>2400||w<=sw+4) return;
+      m.setAttribute('content','width='+Math.ceil(w));
+    }catch(e){}
+  }
+  if(document.readyState==='complete') setTimeout(go,80);
+  else window.addEventListener('load',function(){ setTimeout(go,80); });
+})();
+</script>
+</body>
+</html>
