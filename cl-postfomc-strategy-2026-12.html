@@ -55,7 +55,8 @@
   td.l{text-align:left;}
   td.b{font-weight:900; color:var(--navy);}
   td.mat{background:#e9f4eb !important; font-weight:900; color:var(--navy);}
-  .st{display:inline-block; min-width:11mm; border-radius:1.4mm; padding:0.5mm 1.6mm; font-size:9.2px; font-weight:800;}
+  .st{display:inline-block; min-width:13mm; border-radius:1.4mm; padding:0.5mm 1.6mm; font-size:9.2px; font-weight:800;}
+  .st small{display:block; font-size:7.6px; font-weight:700; opacity:.85; line-height:1.15; margin-top:0.3mm;}
   .st.s0{background:#e9f4eb; color:#15803d;}
   .st.s1{background:#fef3c7; color:#b45309;}
   .st.s2{background:#fee2e2; color:#dc2626;}
@@ -63,6 +64,9 @@
   .lgd{font-size:9px; color:var(--ink2); margin-top:1mm; line-height:1.4;}
   .lgd b{color:var(--ink);}
   .key{font-size:10.3px; font-weight:800; color:var(--navy); background:#e9f4eb; border-left:3px solid var(--navy); border-radius:1.5mm; padding:1.2mm 2.4mm; margin-top:1mm; line-height:1.4;}
+  .mini{background:var(--bg); border:1px solid var(--line); border-radius:1.5mm; padding:1.4mm 2.4mm; font-size:9.6px; line-height:1.45; color:var(--ink2);}
+  .mini .mt{font-size:10.3px; font-weight:900; color:var(--amber, #b45309); margin-bottom:0.8mm;}
+  .mini b{color:var(--ink);}
 
   .duo{display:grid; grid-template-columns:1fr 1fr; gap:3.5mm; align-items:stretch;}
   .card{border:1px solid var(--line); border-radius:2mm; background:#fff; padding:1.8mm 2.4mm; display:flex; flex-direction:column; gap:1mm;}
@@ -108,54 +112,59 @@
     <div class="fact"><b>讀法：</b>市場已定價 2027 年再加息，<b>2028 年起進入回落段</b>——票息梯按「市場預期的整條路徑」定價，不是按單次公佈。</div>
   </div>
 
-  <div class="sec"><span class="n">2</span><span class="t">被收回的機會——現時評估全部「極低／低」</span><span class="hint">收回與否，決定權完全在發行商；首 12 個月合約上不可贖回</span></div>
+  <div class="sec"><span class="n">2</span><span class="t">被收回的機會——各可贖回日實數（距離）</span><span class="hint">收回與否，決定權完全在發行商；首 12 個月合約上不可贖回</span></div>
   <table>
-    <tr><th style="width:23%">5 年期方案（客收年化）</th><th>首 12 個月</th><th>可贖回日 1<br>（第 12 月）</th><th>可贖回日 2<br>（第 24 月）</th><th>可贖回日 3<br>（第 36 月）</th><th>可贖回日 4<br>（第 48 月）</th><th style="width:14%">到期收取</th></tr>
-    <tr><td class="l"><b>★ 真鎖息之選</b>　5.09% → <b>4.64%</b></td><td><span class="st lock">鎖定</span></td><td><span class="st s0">極低</span></td><td><span class="st s0">極低</span></td><td><span class="st s0">極低</span></td><td><span class="st s0">極低</span></td><td class="mat">125.45</td></tr>
-    <tr><td class="l"><b>★ 穩健平衡</b>　5.38% → <b>4.88%</b></td><td><span class="st lock">鎖定</span></td><td><span class="st s0">極低</span></td><td><span class="st s0">極低</span></td><td><span class="st s0">極低</span></td><td><span class="st s1">低</span></td><td class="mat">126.90</td></tr>
-    <tr><td class="l">最高年化　5.97% → <b>5.36%</b></td><td><span class="st lock">鎖定</span></td><td><span class="st s1">低</span></td><td><span class="st s1">低</span></td><td><span class="st s1">低</span></td><td><span class="st s2">中</span></td><td class="mat">129.85</td></tr>
+    <tr><th style="width:26%">5 年期方案（增長率｜持有至到期年化）</th><th>首 12 個月</th><th>可贖回日 1<br>（第 12 月）</th><th>可贖回日 2<br>（第 24 月）</th><th>可贖回日 3<br>（第 36 月）</th><th>可贖回日 4<br>（第 48 月）</th><th style="width:12%">到期收取</th></tr>
+    <tr><td class="l"><b>★ 真鎖息之選｜Barclays 5.09%</b><br><span style="font-size:8.8px;color:#94a3b8">持有至到期年化 4.64%</span></td><td><span class="st lock">鎖定</span></td><td><span class="st s0">極低<small>+0.93 厘</small></span></td><td><span class="st s0">極低<small>+0.87 厘</small></span></td><td><span class="st s0">極低<small>+0.89 厘</small></span></td><td><span class="st s0">極低<small>+0.66 厘</small></span></td><td class="mat">125.45</td></tr>
+    <tr><td class="l"><b>★ 穩健平衡｜Barclays 5.38%</b><br><span style="font-size:8.8px;color:#94a3b8">持有至到期年化 4.88%</span></td><td><span class="st lock">鎖定</span></td><td><span class="st s0">極低<small>+0.70 厘</small></span></td><td><span class="st s0">極低<small>+0.66 厘</small></span></td><td><span class="st s0">極低<small>+0.68 厘</small></span></td><td><span class="st s1">低<small>+0.46 厘</small></span></td><td class="mat">126.90</td></tr>
+    <tr><td class="l">最高年化｜Barclays 5.97%<br><span style="font-size:8.8px;color:#94a3b8">持有至到期年化 5.36%</span></td><td><span class="st lock">鎖定</span></td><td><span class="st s1">低<small>+0.24 厘</small></span></td><td><span class="st s1">低<small>+0.22 厘</small></span></td><td><span class="st s1">低<small>+0.27 厘</small></span></td><td><span class="st s2">中<small>+0.07 厘</small></span></td><td class="mat">129.85</td></tr>
+    <tr><td class="l">UBS 最高年化｜UBS 5.20%<br><span style="font-size:8.8px;color:#94a3b8">持有至到期年化 4.73%</span></td><td><span class="st lock">鎖定</span></td><td><span class="st s0">極低<small>+0.75 厘</small></span></td><td><span class="st s0">極低<small>+0.72 厘</small></span></td><td><span class="st s0">極低<small>+0.65 厘</small></span></td><td><span class="st s0">極低<small>+0.65 厘</small></span></td><td class="mat">126.00</td></tr>
   </table>
-  <div class="lgd">評估基準＝發行商「重新借錢的成本」減「票據剩餘成本」之距離（12-10 市場水平）：<b>極低／低＝幾乎沒有收回誘因</b>；「中」＝開始有少許誘因（僅最高年化一張、且只出現在最後一個可贖回日）。UBS 同年期形狀相同、全期「極低」（4.56%–5.20%）。</div>
+  <div class="lgd"><b>距離＝發行商重新借入同年期資金的成本 − 該張票據的剩餘年化成本</b>（按 2026-12-10 市場水平）：正數＝發行商收回後要付更貴利息＝<b>沒有誘因收回</b>；數字越大越安全。「極低」＝距離約 0.6 厘以上、「低」＝約 0.3–0.6 厘、「中」＝約 0.1–0.3 厘；只有最高年化一張在最後一個可贖回日進入「中」——已如實列明。</div>
 
   <div class="duo">
     <div class="card">
       <div class="ct">迷思破解：「等 2027 年再加息先買，息會更靚？」——實數：加息落地，票息反而回落</div>
-      <svg viewBox="0 0 560 200" role="img" aria-label="12月8日與12月10日票息對照斜線圖">
-        <line x1="60" y1="160.4" x2="500" y2="160.4" stroke="#e2e8e0" stroke-width="1"/>
-        <line x1="60" y1="112.2" x2="500" y2="112.2" stroke="#e2e8e0" stroke-width="1"/>
-        <line x1="60" y1="64.0" x2="500" y2="64.0" stroke="#e2e8e0" stroke-width="1"/>
-        <text x="52" y="163.4" font-size="10" fill="#94a3b8" text-anchor="end">5.0%</text>
-        <text x="52" y="115.2" font-size="10" fill="#94a3b8" text-anchor="end">5.5%</text>
-        <text x="52" y="67.0" font-size="10" fill="#94a3b8" text-anchor="end">6.0%</text>
-        <text x="170" y="188" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">12 月 8 日（議息前）</text>
-        <text x="400" y="188" font-size="11" font-weight="700" fill="#0d6c29" text-anchor="middle">12 月 10 日（議息後＝今日）</text>
-        <line x1="170" y1="109.3" x2="400" y2="142.0" stroke="#C29214" stroke-width="2.5" stroke-dasharray="7 5"/>
-        <circle cx="170" cy="109.3" r="6.5" fill="#C29214" stroke="#fff" stroke-width="2"/>
-        <circle cx="400" cy="142.0" r="6.5" fill="#0d6c29" stroke="#fff" stroke-width="2"/>
-        <text x="160" y="104" font-size="11" font-weight="800" fill="#7c4a12" text-anchor="end">5.43%</text>
-        <text x="160" y="118" font-size="8.8" fill="#94a3b8" text-anchor="end">客收約 4.92%</text>
-        <text x="412" y="147" font-size="11" font-weight="800" fill="#0d6c29">5.09%</text>
-        <text x="412" y="161" font-size="8.8" fill="#94a3b8">客收約 4.64%</text>
-        <rect x="252" y="132" rx="8" width="66" height="17" fill="#fee2e2"/>
-        <text x="285" y="144.5" font-size="10.5" font-weight="900" fill="#dc2626" text-anchor="middle">↓ 0.34 厘</text>
-        <line x1="170" y1="52.4" x2="400" y2="57.2" stroke="#C29214" stroke-width="2.5" stroke-dasharray="7 5"/>
-        <circle cx="170" cy="52.4" r="6.5" fill="#C29214" stroke="#fff" stroke-width="2"/>
-        <circle cx="400" cy="57.2" r="6.5" fill="#0d6c29" stroke="#fff" stroke-width="2"/>
-        <text x="160" y="47" font-size="11" font-weight="800" fill="#7c4a12" text-anchor="end">6.02%</text>
-        <text x="160" y="61" font-size="8.8" fill="#94a3b8" text-anchor="end">客收約 5.40%</text>
-        <text x="412" y="52" font-size="11" font-weight="800" fill="#0d6c29">5.97%</text>
-        <text x="412" y="66" font-size="8.8" fill="#94a3b8">客收約 5.36%</text>
-        <rect x="252" y="41" rx="8" width="66" height="17" fill="#fee2e2"/>
-        <text x="285" y="53.5" font-size="10.5" font-weight="900" fill="#dc2626" text-anchor="middle">↓ 0.05 厘</text>
-        <text x="86" y="26" font-size="10" font-weight="800" fill="#7c4a12" text-anchor="start">5 年期真鎖息之選</text>
-        <text x="86" y="40" font-size="10" font-weight="800" fill="#7c4a12" text-anchor="start">5 年期最高年化</text>
+      <svg viewBox="0 0 620 200" role="img" aria-label="12月8日與12月10日票息對照斜線圖">
+        <line x1="70" y1="160.4" x2="560" y2="160.4" stroke="#e2e8e0" stroke-width="1"/>
+        <line x1="70" y1="112.2" x2="560" y2="112.2" stroke="#e2e8e0" stroke-width="1"/>
+        <line x1="70" y1="64.0" x2="560" y2="64.0" stroke="#e2e8e0" stroke-width="1"/>
+        <text x="62" y="163.4" font-size="10" fill="#94a3b8" text-anchor="end">5.0%</text>
+        <text x="62" y="115.2" font-size="10" fill="#94a3b8" text-anchor="end">5.5%</text>
+        <text x="62" y="67.0" font-size="10" fill="#94a3b8" text-anchor="end">6.0%</text>
+        <text x="230" y="188" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">12 月 8 日（議息前）</text>
+        <text x="460" y="188" font-size="11" font-weight="700" fill="#0d6c29" text-anchor="middle">12 月 10 日（議息後＝今日）</text>
+        <line x1="230" y1="52.4" x2="460" y2="57.2" stroke="#C29214" stroke-width="2.5" stroke-dasharray="7 5"/>
+        <text x="222" y="41" font-size="11.5" font-weight="900" fill="#7c4a12" text-anchor="end">Barclays 6.02%</text>
+        <text x="222" y="55" font-size="8.8" fill="#94a3b8" text-anchor="end">最高年化 · 客收約 5.40%</text>
+        <circle cx="230" cy="52.4" r="6.5" fill="#C29214" stroke="#fff" stroke-width="2"/>
+        <circle cx="460" cy="57.2" r="6.5" fill="#0d6c29" stroke="#fff" stroke-width="2"/>
+        <text x="472" y="49" font-size="11.5" font-weight="900" fill="#0d6c29">Barclays 5.97%</text>
+        <text x="472" y="63" font-size="8.8" fill="#94a3b8">客收約 5.36%</text>
+        <rect x="315" y="33" rx="8" width="64" height="17" fill="#fee2e2"/>
+        <text x="347" y="45.5" font-size="10.5" font-weight="900" fill="#dc2626" text-anchor="middle">↓ 0.05 厘</text>
+        <line x1="230" y1="109.3" x2="460" y2="142.0" stroke="#C29214" stroke-width="2.5" stroke-dasharray="7 5"/>
+        <text x="222" y="96" font-size="11.5" font-weight="900" fill="#7c4a12" text-anchor="end">Barclays 5.43%</text>
+        <text x="222" y="110" font-size="8.8" fill="#94a3b8" text-anchor="end">真鎖息之選 · 客收約 4.92%</text>
+        <circle cx="230" cy="109.3" r="6.5" fill="#C29214" stroke="#fff" stroke-width="2"/>
+        <circle cx="460" cy="142.0" r="6.5" fill="#0d6c29" stroke="#fff" stroke-width="2"/>
+        <text x="472" y="139" font-size="11.5" font-weight="900" fill="#0d6c29">Barclays 5.09%</text>
+        <text x="472" y="153" font-size="8.8" fill="#94a3b8">客收約 4.64%</text>
+        <rect x="315" y="128" rx="8" width="64" height="17" fill="#fee2e2"/>
+        <text x="347" y="140.5" font-size="10.5" font-weight="900" fill="#dc2626" text-anchor="middle">↓ 0.34 厘</text>
       </svg>
-      <div class="key">票息跟隨市場「遠期利率曲線」，不是議息日——加息預期一早就入價，落地後遠期曲線回落（美國 10 年期債息 5.00%→4.94%），票息梯不升反跌。等待＝少收一年增長＋只賺浮動短息＋賭單邊。</div>
+      <div class="key">票息跟隨市場「遠期利率曲線」，不是議息日——加息預期一早就入價，落地後遠期曲線回落（美國 10 年期債息 5.00%→4.94%），票息梯不升反跌。</div>
+      <div class="mini">
+        <div class="mt">點解今日認購，之後轉鷹／轉鴿都較上算？</div>
+        <div>· <b>轉鷹</b>（真再加息）：閣下已鎖定今日梯階、坐到尾照收今日高息；新票息只會反映「市場估錯的差額」——預期一形成即入價（實數：12/8→12/10，5.43%→5.09%）。</div>
+        <div>· <b>轉鴿</b>（減息提前）：新票息梯只會更低（聯儲局自身預測 2028 年底 4.1%、2029 年底 3.6%），而即使屆時被收回，閣下仍按增長表袋足已增長年份、本金早落袋。</div>
+        <div>· 唯一的輸法是永遠在等一個更好的價——在減息段，那個價不會出現。</div>
+      </div>
     </div>
 
     <div class="card">
-      <div class="ct">倘若被提早收回：本金任何情境都不會損失——「落後」只是相對「不被收回」的假設</div>
-      <svg viewBox="0 0 560 210" role="img" aria-label="三個情境五年後總值對比長條圖">
+      <div class="ct">倘若被提早收回——示例：Barclays 5.38%（持有至到期年化 4.88%）；本金任何情境都不會損失</div>
+      <svg viewBox="0 0 560 218" role="img" aria-label="三個情境五年後總值對比長條圖">
         <line x1="40" y1="185" x2="520" y2="185" stroke="#475569" stroke-width="1.5"/>
         <rect x="57" y="28.8" width="96" height="156.2" rx="4" fill="#0d6c29"/>
         <rect x="232" y="31.2" width="96" height="153.8" rx="4" fill="#C29214"/>
@@ -163,17 +172,18 @@
         <text x="105" y="22" font-size="12.5" font-weight="900" fill="#0d6c29" text-anchor="middle">126.90</text>
         <text x="280" y="25" font-size="12.5" font-weight="900" fill="#7c4a12" text-anchor="middle">124.9</text>
         <text x="455" y="28" font-size="12.5" font-weight="900" fill="#475569" text-anchor="middle">122.3</text>
-        <text x="105" y="198" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">坐到到期</text>
-        <text x="280" y="198" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">第 2 年被收回</text>
-        <text x="280" y="208" font-size="8.8" fill="#94a3b8" text-anchor="middle">之後以 4.1% 再投資</text>
-        <text x="455" y="198" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">全程坐浮動息</text>
-        <text x="455" y="208" font-size="8.8" fill="#94a3b8" text-anchor="middle">沒有鎖息（4.1%×5 年）</text>
-        <rect x="336" y="70" rx="8" width="60" height="17" fill="#e9f4eb"/>
-        <text x="366" y="82.5" font-size="10.5" font-weight="900" fill="#15803d" text-anchor="middle">多 2.7 點</text>
-        <rect x="162" y="46" rx="8" width="62" height="17" fill="#e2e8e0"/>
-        <text x="193" y="58.5" font-size="10.5" font-weight="900" fill="#475569" text-anchor="middle">約 −2 點</text>
+        <text x="105" y="197" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">坐到到期</text>
+        <text x="105" y="209" font-size="8.8" fill="#94a3b8" text-anchor="middle">100＋5.38×5＝126.90</text>
+        <text x="280" y="197" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">第 2 年被收回</text>
+        <text x="280" y="209" font-size="8.8" fill="#94a3b8" text-anchor="middle">先收 110.76 → ×(1.041)³＝124.9</text>
+        <text x="455" y="197" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">全程坐浮動息</text>
+        <text x="455" y="209" font-size="8.8" fill="#94a3b8" text-anchor="middle">100×(1.041)⁵＝122.3</text>
+        <rect x="336" y="60" rx="8" width="60" height="17" fill="#e9f4eb"/>
+        <text x="366" y="72.5" font-size="10.5" font-weight="900" fill="#15803d" text-anchor="middle">多 2.7 點</text>
+        <rect x="162" y="52" rx="8" width="62" height="17" fill="#e2e8e0"/>
+        <text x="193" y="64.5" font-size="10.5" font-weight="900" fill="#475569" text-anchor="middle">約 −2 點</text>
       </svg>
-      <div class="key">每 100 認購、5 年後總值。即使第 2 年被收回、其後按聯儲局 2028 年預測 4.1% 再投資，總值 124.9 仍<b>多過全程坐浮動息的 122.3（多 2.7 點）</b>——因為頭兩年已鎖收 5.38%；首年被收回的年化（5.38%）更是全表最高。「落後」只存在於與「不被收回的平行宇宙」比較。</div>
+      <div class="key">三條數講晒：①坐到到期＝100＋5.38×5＝126.90；②第 2 年被收回＝先按增長表收取 110.76（頭兩年已袋 10.76 厘增長），剩餘 3 年以聯儲局 2028 年預測 4.1% 再投資＝110.76×(1.041)³＝124.9；③全程不認購、坐浮動息＝100×(1.041)⁵＝122.3。<br>「少約 2 點」是與「不被收回的平行宇宙」比較——但真正的選擇從來不是「做與不做」：即使最不利情境（被收回＋低息再投資），認購者的 124.9 仍<b>多過不認購的 122.3（多 2.7 點）</b>——任何利率路徑，鎖了息的客戶都佔先。</div>
     </div>
   </div>
 
