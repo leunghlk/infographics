@@ -102,6 +102,7 @@
 <script>
 // ⬇️  出新圖：喺呢個 list 頂部加一行（排第一 = ★新，分類之下會自動變卡片）
 const PAGES = [
+  {g:"rm", f:"客戶方案_CallableLinear_產品簡介_2026-12-10.pptx", t:"⬇ PPTX 下載｜客戶方案 · Callable Linear 產品簡介（10 頁 PPT：這是什麼＋增長表雙軸圖／今日報價兩方案梯／議息後收回機會實數＋迷思破解／被收回後三情境對照 126.90·124.9·122.3／Barclays×UBS 評級；報價 2026-12-10）", d:"2026-12-10"},
   {g:"fund", f:"funds-postfomc-bond4-A4-2026-12.html", t:"議息之後 · 債券基金部署對策（A4 四隻純債一頁通：SUPRA 超國家×超短債×短存續期 AM2×PIMCO Income II——FOMC 12/9 加息後的表現・風險・收息・費用・部署：持有／換馬／新錢／時機＋三注時刻表＋長揸收息客洗唔洗沽）", d:"2026-12-10"},
   {g:"rm", f:"cl-postfomc-strategy-2026-12.html", t:"聯儲局議息後 · Callable Linear 策略速覽（一張圖三件事：①各可贖回日收回實數距離＋極低/低/中燈號——真鎖息 5.09%／穩健平衡 5.38%／最高年化 5.97%／UBS 5.20%②「等 2027 再加息先買」迷思斜線圖：12/8→12/10 真鎖息 5.43%→5.09%、最高年化 6.02%→5.97%，加息落地票息不升反跌③被收回後再投資三情境 126.90／124.9／122.3＝任何利率路徑鎖息客佔先；報價 2026-12-10）", d:"2026-12-10"},
   {g:"rm", f:"rm-cl-5min-2026-12-09.html", t:"Callable Linear 5 分鐘 · 年尾見客賣什麼（PPT 式四頁：客三聲音→增長表圖→四角度→分流 L1/L2/L3→話術→紅線五句→⭐被收回打和線 4.8 厘＝減 2–4 次息→jump start；報價 2026-12-08）", d:"2026-12-09"},
@@ -184,11 +185,21 @@ function renderCards(){
 }
 // 🔁 cache-buster：跟返張卡嘅 d 日期——改板必同步 d（規矩），日期一變 iframe/獨立頁自動食新版，唔再食 10 分鐘舊 cache
 function pageURL(i){ var p=PAGES[i]; return p.f+"?v="+String(p.d).replace(/-/g,"")+(p.r||""); }
+function isDL(i){ return /\.(pptx|pdf|zip|xlsx|docx)$/i.test(PAGES[i].f); }
+function dlFrame(i){ var p=PAGES[i];
+  return 'data:text/html;charset=utf-8,'+encodeURIComponent(
+    '<body style="font-family:system-ui,-apple-system,sans-serif;background:#fff;padding:48px;text-align:center">'+
+    '<p style="font-size:16px;font-weight:800;color:#0d6c29;margin:0 0 6px;">此卡為檔案下載</p>'+
+    '<p style="font-size:12px;color:#475569;margin:0 0 18px;">'+p.f+'</p>'+
+    '<a href="'+encodeURI(p.f)+'?v='+String(p.d).replace(/-/g,'')+'" download style="display:inline-block;background:#2563eb;color:#fff;padding:13px 26px;border-radius:10px;text-decoration:none;font-weight:800;font-size:15px;">⬇ 下載檔案</a>'+
+    '<p style="font-size:11px;color:#94a3b8;margin-top:16px;">（手機：長按上面的按鈕 →「下載連結檔案」；或按右上「↗ 開獨立頁」）</p></body>');
+}
 document.getElementById("tapopen").onclick=()=>window.open(pageURL(cur),"_blank");
 function show(i, scroll){
   cur=i;
   frame.style.height="150px"; box.style.height="150px"; frame.style.transform="none"; // 切頁先歸零，防上一頁高度閃殘留
-  frame.src=pageURL(i);
+  if(isDL(i)){ frame.style.height="240px"; box.style.height="240px"; frame.src=dlFrame(i); }
+  else { frame.src=pageURL(i); }
   openA.href=pageURL(i);
   cards.querySelectorAll(".card").forEach(x=>x.classList.toggle("on", x.getAttribute("data-i")===String(i)));
   hint.textContent = `共 ${PAGES.length} 張 · 而家睇緊：${PAGES[i].t}（${PAGES[i].d}）· 撳卡片揀頁，或用搜尋搵關鍵字${matchMedia("(max-width:700px)").matches?" · 電話睇靚圖：撳預覽開全頁":""}`;
