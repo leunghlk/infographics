@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>息口近頂，而家鎖——六條數據支柱（RM 內部 2026-12-17）</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --navy:#0d6c29; --gold:#C29214;
+    --ink:#1e293b; --ink2:#475569; --ink3:#94a3b8; --line:#d8dee9; --bg:#f6f7fa; --surface:#ffffff;
+    --ambt:#92400e; --grnt:#15803d; --redt:#b91c1c;
+  }
+  html,body{background:var(--bg);}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    color:var(--ink); line-height:1.3;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .sheet{
+    width:297mm; min-height:198mm; margin:6mm auto; background:var(--surface);
+    padding:2mm 5mm; box-shadow:0 2px 14px rgba(0,0,0,.10);
+    display:flex; flex-direction:column; gap:1.6mm;
+  }
+  @media print{
+    body{background:#fff;}
+    .sheet{margin:0; box-shadow:none; width:auto; min-height:auto;}
+  }
+  @page{size:A4 landscape; margin:0.5mm 5mm;}
+
+  .hd{display:flex; justify-content:space-between; align-items:flex-end; border-bottom:3px solid var(--navy); padding-bottom:0.8mm;}
+  .hd h1{font-size:17px; font-weight:900; letter-spacing:.01em; color:var(--navy);}
+  .hd h1 .thin{color:var(--ink2); font-weight:600; font-size:10.5px;}
+  .hd .asof{text-align:right; font-size:8.6px; color:var(--ink3); line-height:1.3;}
+  .hd .asof b{color:var(--navy); font-size:9px;}
+
+  .banner{background:var(--navy); color:#fff; border-radius:2mm; padding:1.6mm 2.6mm; font-size:11px; font-weight:800; text-align:center; letter-spacing:.02em;}
+  .banner small{display:block; font-size:8.8px; font-weight:500; opacity:.88; margin-top:0.6mm;}
+
+  .grid{display:grid; grid-template-columns:1fr 1fr 1fr; gap:2mm;}
+  .card{border:1px solid var(--line); border-radius:2.2mm; background:#fff; padding:1.7mm 2.1mm 1.4mm; display:flex; flex-direction:column; gap:0.9mm;}
+  .card .n{display:flex; align-items:center; gap:1.3mm;}
+  .card .n .c{flex:none; width:4.6mm; height:4.6mm; border-radius:50%; background:var(--navy); color:#fff; font-size:10px; font-weight:900; display:flex; align-items:center; justify-content:center;}
+  .card .n .t{font-size:10.8px; font-weight:900; color:var(--navy);}
+  .card .cs{font-size:8.9px; line-height:1.32; color:var(--ink2);}
+  .card .cs b{color:var(--ink);}
+  .card .big{font-size:19px; font-weight:900; color:var(--navy); line-height:1.12;}
+  .card .big .u{font-size:10px; font-weight:700; color:var(--ink2);}
+  .card .g{color:var(--grnt); font-weight:800;}
+  .card .r{color:var(--redt); font-weight:800;}
+  .card table{width:100%; border-collapse:collapse;}
+  .card td{font-size:8.4px; color:var(--ink); padding:0.4mm 0.8mm; border-bottom:1px solid var(--line); text-align:center;}
+  .card td.b{font-weight:800; color:var(--navy);}
+  .card td.l{text-align:left;}
+
+  .strip{background:var(--bg); border:1px solid var(--line); border-radius:1.8mm; padding:1.1mm 2mm; font-size:8.8px; color:var(--ink2); line-height:1.3;}
+  .strip b{color:var(--ink);}
+  .strip .r{color:var(--redt); font-weight:800;}
+  .strip .g{color:var(--grnt); font-weight:800;}
+
+  .quote{border-left:1.2mm solid var(--gold); background:var(--bg); border-radius:0 1.6mm 1.6mm 0; padding:1.2mm 1.9mm; font-size:9.4px; color:var(--ink); line-height:1.35;}
+  .quote b{color:var(--grnt);}
+
+  .ft{font-size:7.4px; color:var(--ink3); line-height:1.25;}
+  .ft b{color:var(--ink2);}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="hd">
+    <div>
+      <h1>息口近頂，而家鎖——六條數據支柱 <span class="thin">· 不是觀點，是六條獨立數據鏈的交叉驗證（CL／SUPRA／CD 部署的數據基礎）</span></h1>
+    </div>
+    <div class="asof"><b>2026-12-17</b>｜數據源：FRED（DGS10／CPIAUCSL／FEDFUNDS，1986–2026，490 個月）｜報價 2026-12-08 desk sheet｜🔒內部使用</div>
+  </div>
+
+  <div class="banner">核心訊息：點陣圖顯示 2027 年再加息 0.5% 後本輪週期見頂、2028 年起回落——高息平台就在當下，而非遠方；鎖定 4.9–5.4 厘＝鎖住週期頂部平台、避開歷史上平均 5.2 個百分點的下坡</div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="n"><span class="c">1</span><span class="t">點陣圖已畫出「先加後減」的鐘形</span></div>
+      <div class="big">4.50–4.75<span class="u">% ＝ 2027 年見頂區</span></div>
+      <div class="cs">2027 年再加息 0.5%（政策利率至 4.50–4.75%）後<b>本輪週期見頂</b>，2028/29 回落至 3.2–3.6%——<span class="g">高位區＝當下至 2027 年中</span>，「等」的終點站官方已公佈。</div>
+    </div>
+    <div class="card">
+      <div class="n"><span class="c">2</span><span class="t">實質政策利率遠低於歷史緊縮終點</span></div>
+      <div class="big">+0.15<span class="u">% vs 歷史終點 +2.5% 以上</span></div>
+      <div class="cs">現時 3.88%−3.73%（CPI）＝<b>+0.15%</b>；按點陣圖加足後亦僅約 +0.65–0.9%——低於 1990（+3.62）／2000（+2.80）／2007（+2.56）／2023（+2.08）四次緊縮終點。本輪加息＝<span class="g">補回 2021 年 −5.2pp 的政策落後，補完即見頂</span>。</div>
+    </div>
+    <div class="card">
+      <div class="n"><span class="c">3</span><span class="t">通脹領先政策與債息約 12–15 個月</span></div>
+      <div class="cs">CPI 領先聯邦基金利率 12–15 個月時相關最高（<b>r=0.463</b> vs 同期 0.397）；領先 10 年期債息亦然（r=0.380）。實證：<b>CPI 2022-06 見頂 9.0% → 10Y 2023-10 才見頂 5.0%（滯後 16 個月）</b>。通脹頂已過三年半——<span class="g">政策頂已在場或就到</span>。</div>
+    </div>
+    <div class="card">
+      <div class="n"><span class="c">4</span><span class="t">頂部是平台，不是一點</span></div>
+      <div class="cs">五個加息週期頂部平台：<b>1989 年 3 個月／1995 年 8 個月／2000 年 7 個月／2006-07 年 14 個月／2023-24 年 15 個月</b>——近兩輪均逾一年。4.9–5.4 厘的 CL／SUPRA／CD 鎖住的正是這個平台；<span class="r">「等最高那一點」＝等待一個歷史上從未存在過的東西</span>。</div>
+    </div>
+    <div class="card">
+      <div class="n"><span class="c">5</span><span class="t">錯過頂部的代價，歷史計得到</span></div>
+      <table>
+        <tr><td class="l">1989 頂 9.85%</td><td class="b">→ 谷 2.92%（−6.93pp）</td></tr>
+        <tr><td class="l">2000 頂 6.53%</td><td class="b">→ 谷 0.98%（−5.56pp）</td></tr>
+        <tr><td class="l">2007 頂 5.25%</td><td class="b">→ 谷 0.07%（−5.19pp）</td></tr>
+        <tr><td class="l">2023 頂 5.33%</td><td class="b">→ 谷 4.33%（−1.00pp）</td></tr>
+      </table>
+      <div class="cs">前三個完整週期平均回落 <b>5.2pp</b>——鎖 4.9–5.4 五年＝避開下坡；本輪若僅輕微回落，鎖息打和略贏。</div>
+    </div>
+    <div class="card">
+      <div class="n"><span class="c">6</span><span class="t">現在的名義息，處於 40 年分佈上部三分之一</span></div>
+      <div class="cs">聯邦基金利率 ≥4.9% 的月份僅佔 40 年 <b>36.8%</b>；≥5.4% 僅佔 <b>25.6%</b>——減息週期一旦啟動，此等鎖定息率將變稀缺。10 年期 4.89%（5 厘下方第七日）＝<span class="g">CL 新造息率的「等」窗口正在收窄</span>。</div>
+    </div>
+  </div>
+
+  <div class="quote">對客總結：「數據支持有三條：第一，點陣圖顯示 2027 年再加 0.5% 後本輪週期見頂、2028 年起回落——高息平台就在當下；第二，過去五個加息週期的頂部平均維持約 9 至 15 個月，且每次週期見頂後利率回落 1 至 7 個百分點——鎖定現時 4.9 至 5.4 厘，等同鎖住這個平台、避開下坡；第三，即使 2027 年加息完全兌現，實質政策利率亦只回升至約 +0.65%，遠低於歷次緊縮終點的 +2.5% 以上——即這輪加息是『補回 2021 年的落後』，補完即見頂。<b>今日鎖定，是把市場預測路徑的高位，變成您合約上白紙黑字的數字。</b>」</div>
+
+  <div class="strip"><span class="r">誠實位：</span>唯一支持「等待」的情境＝通脹反彈令聯儲局加息*超出點陣圖*（尾部而非基準）；即使出現，已持有票據收回機會更低、坐足全期收足，並可預留額度屆時補充更高息票據——梯階式兩面不吃虧。｜研究方法：FRED 月度數據、CPI 同比、皮爾遜相關係數；2021–26 分段相關為負（FF r=−0.538／10Y r=−0.431）＝「通脹回落＝債息即跌」不成立，政策反應滯後約一年。</div>
+
+  <div class="ft"><b>內部 RM 參考 · 勿外傳｜</b>數據源：FRED（DGS10／CPIAUCSL／FEDFUNDS，1986 年至 2026 年 11 月，490 個月觀測）；CL 為發行商信用產品、非存款不保本、年期內不派息到期一筆過；基金派息可從資本派發、SUPRA 過往數據為模擬組合紀錄非實績；CD 恒生報價以當日為準。本頁不構成任何要約或投資建議。</div>
+
+</div>
+</body>
+</html>
